@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Muestra de web · Premium Barber Shop Afro</title>
+<meta name="description" content="Barbería especialista en cabello afro y rizado en Carrer del Parlament 36-38, Barcelona. Más de 28 años de experiencia. Con cita previa.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Tu web nueva, Garder"><meta property="og:description" content="Muestra hecha por Faro para Premium Barber Shop Afro."><meta property="og:image" content="https://agenciafaroia.com/para/premium-barber-shop/web/img/portada.jpg"><meta property="og:type" content="website">
+<meta name="theme-color" content="#1A0F0A">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+/* Concepto: la página es un fade. El rizo se rapa con el dedo; cada sección es una parada en la barbería. */
+:root{--pelo:#1A0F0A;--piel:#C98A58;--piel-2:#E0AE81;--capa:#EEF1F5;--tinta:#20130D;--talco:#FFD447;--azul:#1597DE;--rojo:#D83A34;--linea:rgba(32,19,13,.16);--gl:max(20px,env(safe-area-inset-left,0px));--gr:max(20px,env(safe-area-inset-right,0px));
+--d:"Big Shoulders Display","League Gothic","Arial Narrow",Impact,sans-serif;--t:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:20px}
+body{background:var(--capa);color:var(--tinta);font-family:var(--t);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;padding-bottom:calc(78px + env(safe-area-inset-bottom,0px));overflow-x:clip}
+a{color:inherit}button{font:inherit;color:inherit}img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--azul);outline-offset:3px}
+.in{max-width:1120px;margin:0 auto;padding-left:var(--gl);padding-right:var(--gr)}
+.muestra{background:var(--talco);color:var(--tinta);font-size:13px;font-weight:600;text-align:center;padding:7px 14px}
+.poste{position:fixed;left:0;top:0;height:6px;width:100%;z-index:40;transform-origin:0 0;transform:scaleX(0);background:repeating-linear-gradient(115deg,#fff 0 14px,var(--rojo) 14px 28px,#fff 28px 42px,#2456B8 42px 56px);background-size:140px 100%;animation:gira 2.4s linear infinite}
+@keyframes gira{to{background-position:124px 0}}
+h1,h2,h3{font-family:var(--d);font-weight:900;line-height:.95;letter-spacing:-.005em;text-wrap:balance}
+h2{font-size:clamp(2.6rem,1.9rem + 3.4vw,4.6rem);margin-bottom:.3em}
+section{padding-block:clamp(56px,8vw,100px);position:relative}
+.lead{max-width:56ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border:0;border-radius:12px;font-weight:700;font-size:1.05rem;text-decoration:none;text-align:center;cursor:pointer;transition:transform .18s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.97)}
+.btn svg{width:22px;height:22px;flex:none}
+.b-pelo{background:var(--pelo);color:#fff}.b-borde{background:transparent;border:2px solid currentColor}.b-talco{background:var(--talco);color:var(--tinta)}.wa{background:#25D366;color:#06210F}
+/* portada */
+.hero{position:relative;background:linear-gradient(180deg,#3a2115 0%,#8a5533 34%,var(--piel) 58%,var(--piel-2) 100%);overflow:hidden;padding-block:0}
+.hero .foto{position:absolute;left:0;right:0;top:0;height:60%;background:url(img/garder.webp) 72% 22%/cover no-repeat;-webkit-mask:linear-gradient(#000 62%,transparent);mask:linear-gradient(#000 62%,transparent)}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:none}
+.hero::before{content:"";position:absolute;inset:0 0 auto;height:150px;background:linear-gradient(rgba(20,11,7,.85),transparent);z-index:2;pointer-events:none}
+.top{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px;color:#fff;pointer-events:none}
+.top>*{pointer-events:auto}
+.marca{max-width:62vw;display:flex;align-items:center;gap:10px;font-family:var(--d);font-weight:800;font-size:1.3rem;line-height:1;text-decoration:none}
+.marca img{width:46px;height:46px}
+.lang{display:flex;background:rgba(0,0,0,.6);border-radius:99px;padding:3px}
+.lang button{border:0;background:transparent;color:#fff;font:600 14px var(--t);min-width:42px;min-height:38px;border-radius:99px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:var(--tinta)}
+.hero-b{position:relative;z-index:2;padding-top:clamp(190px,33vh,330px);padding-bottom:44px;pointer-events:none}
+.hero-b a,.hero-b button{pointer-events:auto}
+.hero h1{font-size:clamp(3.5rem,2.4rem + 4.6vw,6rem);line-height:.88;max-width:16ch}
+.hero .cita{font-size:1.1rem;font-weight:500;max-width:34ch;margin:16px 0 22px}.hero .cita b{display:block;font-weight:600;font-size:.92rem;margin-top:4px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}.prueba{display:none;font-weight:700;font-size:1.05rem}
+.rapa{display:inline-flex;align-items:center;gap:8px;background:rgba(26,15,10,.85);color:#fff;border:0;border-radius:99px;font-weight:600;font-size:.92rem;padding:0 16px;min-height:44px;cursor:pointer;margin-bottom:14px}
+#maq{position:absolute;left:0;top:0;width:54px;z-index:4;pointer-events:none;will-change:transform;filter:drop-shadow(0 6px 10px rgba(0,0,0,.4))}
+.datos{background:var(--pelo);color:#fff}
+.datos ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:18px 24px;padding-block:26px}
+.datos b{display:block;font:900 2.3rem/1 var(--d);font-variant-numeric:tabular-nums}.datos li{font-size:.92rem;color:#E8D9CC}
+/* cinta */
+.cinta{overflow:hidden;background:var(--pelo);padding:0 0 26px}
+.cinta div{display:flex;gap:12px;width:max-content;animation:pasa 48s linear infinite}
+.cinta:hover div{animation-play-state:paused}
+.cinta img{height:190px;width:152px;object-fit:cover;border-radius:10px}
+@keyframes pasa{to{transform:translateX(-50%)}}
+/* cortes */
+.look .g{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.marco{position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#111;max-width:520px;width:100%;margin-inline:auto;touch-action:pan-y}
+.marco img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:clip-path .55s cubic-bezier(.7,0,.2,1)}
+.marco .n{position:absolute;right:14px;bottom:12px;z-index:30;background:rgba(26,15,10,.82);color:#fff;border-radius:99px;padding:4px 14px;font-weight:600;font-size:.9rem;font-variant-numeric:tabular-nums}
+.look h3{font-size:clamp(3rem,2.2rem + 4vw,5.4rem);min-height:1.9em;display:flex;align-items:flex-end}
+.escala{display:flex;justify-content:space-between;font-weight:600;font-size:.92rem;margin-top:22px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:52px;background:transparent;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:16px;border-radius:8px;background:radial-gradient(circle,var(--pelo) 2px,transparent 2.4px) 0 0/9px 8px,linear-gradient(90deg,#3a2115,var(--piel) 60%,var(--piel-2))}
+input[type=range]::-moz-range-track{height:16px;border-radius:8px;background:linear-gradient(90deg,#3a2115,var(--piel) 60%,var(--piel-2))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:44px;margin-top:-14px;border-radius:9px;background:var(--pelo);border:4px solid #fff;box-shadow:0 4px 12px rgba(0,0,0,.35)}
+input[type=range]::-moz-range-thumb{width:24px;height:38px;border-radius:9px;background:var(--pelo);border:4px solid #fff}
+.tiras{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:10px 0 24px}
+.tiras button{border:3px solid transparent;border-radius:10px;padding:0;background:none;cursor:pointer;overflow:hidden;aspect-ratio:4/5}
+.tiras img{width:100%;height:100%;object-fit:cover}.tiras button[aria-pressed=true]{border-color:var(--rojo)}
+/* reserva */
+.res-b{background:#fff}
+.res-b .g{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,5vw,60px);align-items:start}
+.tabla{border-top:3px solid var(--tinta)}
+.fila{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:baseline;gap:0 14px;padding:17px 0;border-bottom:1px solid var(--linea);cursor:pointer;transition:background .2s}
+.fila input{width:24px;height:24px;accent-color:var(--rojo);transform:translateY(4px)}
+.fila:has(input:checked){background:linear-gradient(90deg,rgba(255,212,71,.55),rgba(255,212,71,0))}
+.fila b{font:900 1.75rem/1 var(--d)}.fila .p{font:900 1.95rem/1 var(--d);font-variant-numeric:tabular-nums}
+.fila small{grid-column:2;font-size:.94rem;color:#4a362c}.fila .m{grid-column:3;text-align:right;font-size:.9rem;color:#4a362c;white-space:nowrap}
+.ticket{position:sticky;top:26px;background:var(--pelo);color:#fff;border-radius:18px;padding:26px 24px;-webkit-mask:radial-gradient(circle 9px at 50% 100%,transparent 98%,#000) -14px 0/28px 100%;mask:radial-gradient(circle 9px at 50% 100%,transparent 98%,#000) -14px 0/28px 100%;padding-bottom:36px}
+.ticket h3{font-size:1.9rem}.ticket .tot{display:flex;justify-content:space-between;align-items:baseline;font:900 3rem/1 var(--d);margin:10px 0 18px;font-variant-numeric:tabular-nums}.ticket .tot span{font:600 1rem var(--t);color:#CDB9A8}
+.ticket p{color:#E8D9CC;font-size:.98rem}
+.dias{display:flex;gap:8px;overflow-x:auto;padding:6px 2px 14px;scrollbar-width:thin}
+.dias button{flex:none;border:2px solid rgba(255,255,255,.28);background:transparent;color:#fff;border-radius:12px;min-width:64px;min-height:64px;font:800 1.35rem/1 var(--d);cursor:pointer}
+.dias small{display:block;font:600 .78rem var(--t);margin-bottom:3px}.dias button[aria-pressed=true]{background:var(--talco);color:var(--tinta);border-color:var(--talco)}
+.ticket .btn{width:100%;margin-top:10px}
+/* local */
+.tour{background:var(--pelo);color:#F2E6DB}
+.visor{position:relative;overflow-x:auto;border-radius:16px;margin-top:22px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.visor>div{position:relative;width:max(100%,880px)}
+.visor img{width:100%}
+.pt{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;border:0;background:transparent;cursor:pointer}
+.pt::before{content:"";position:absolute;inset:9px;border-radius:50%;background:var(--talco);border:4px solid #fff;box-shadow:0 2px 10px rgba(0,0,0,.5);transition:transform .2s}
+.pt::after{content:"";position:absolute;inset:9px;border-radius:50%;background:var(--talco);animation:late 1.9s ease-out infinite;z-index:-1}
+@keyframes late{to{transform:scale(2.4);opacity:0}}
+.pt[aria-pressed=true]::before{background:var(--rojo);transform:scale(1.25)}
+.ficha{min-height:128px;margin-top:20px}.ficha h3{font-size:2.3rem;color:var(--talco);margin-bottom:6px}
+.puntos{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.puntos button{border:1.5px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:99px;min-height:44px;padding:0 16px;font-weight:600;font-size:.94rem;cursor:pointer}.puntos button[aria-pressed=true]{background:var(--talco);color:var(--tinta);border-color:var(--talco)}
+/* peques */
+.kids{background:var(--azul);color:#03202f;overflow:hidden}
+.kids .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.kids h2{color:#fff}.kids .lead{font-weight:500}
+.carre{position:relative;height:330px;border-radius:18px;overflow:hidden;background:#0C5F91}
+.carre .via{position:absolute;inset:0;background:linear-gradient(90deg,transparent 49%,#fff 49% 51%,transparent 51%) 0 0/100% 100%;-webkit-mask:repeating-linear-gradient(#000 0 44px,transparent 44px 88px);mask:repeating-linear-gradient(#000 0 44px,transparent 44px 88px)}
+.carre .tro{position:absolute;inset:0;background:linear-gradient(90deg,#3FAE5A 0 18%,transparent 18% 82%,#3FAE5A 82%)}
+#kart{position:absolute;left:50%;bottom:22px;width:62px;margin-left:-31px;will-change:transform}
+.carre .obs{position:absolute;top:-70px;width:58px}
+.carre .sc{position:absolute;left:14px;top:12px;background:rgba(3,32,47,.8);color:#fff;border-radius:99px;padding:4px 14px;font-weight:700;font-variant-numeric:tabular-nums;z-index:3}
+.carre .go{position:absolute;inset:0;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;background:rgba(3,32,47,.55);z-index:4;color:#fff;text-align:center;padding:18px}
+.carre .go b{font:900 2.4rem/1 var(--d)}
+.mandos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.mandos button{min-height:62px;border:0;border-radius:14px;background:#fff;color:#03202f;font:900 2rem/1 var(--d);cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.kids ul{list-style:none;font:800 1.7rem/1.05 var(--d);display:grid;gap:10px;margin:20px 0}.kids li{border-top:3px solid rgba(255,255,255,.75);padding-top:10px}
+/* ride */
+.ride{background:#2A1810;color:#F2E6DB}
+.ride .g{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:44px;align-items:center}
+.ride .g>svg{width:100%;height:auto;max-width:460px;display:block;margin-inline:auto}
+.calc{background:rgba(255,255,255,.08);border-radius:16px;padding:20px;margin:20px 0}
+.calc label{font-weight:600;display:block;margin-bottom:8px}
+select,.campo{width:100%;min-height:54px;border-radius:12px;border:2px solid rgba(32,19,13,.25);background:#fff;color:var(--tinta);font:500 1.02rem var(--t);padding:0 14px}
+.calc output{display:block;font:900 2rem/1.05 var(--d);color:var(--talco);margin:16px 0 4px;min-height:1.1em}
+.horas{display:grid;grid-template-columns:auto auto auto;gap:6px 26px;justify-content:start;margin:16px 0;font-variant-numeric:tabular-nums}
+.ride small{display:block;color:#CDB9A8;font-size:.92rem;max-width:52ch;margin-top:12px}
+/* reseñas */
+.rev .g{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px 56px;align-items:center}
+.nota{font:900 clamp(7rem,5rem + 11vw,13rem)/.8 var(--d);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.estre{display:flex;gap:6px;margin-top:16px}.estre svg{width:38px;height:38px;fill:var(--rojo)}
+.rev blockquote{font:800 clamp(1.9rem,1.4rem + 2vw,2.9rem)/1.04 var(--d);max-width:20ch}.rev .q{margin-top:10px;font-size:.95rem;color:#4a362c}
+.barras{list-style:none;margin:24px 0;display:grid;gap:10px;max-width:460px}.barras li{display:grid;grid-template-columns:92px 1fr 40px;gap:12px;align-items:center;font-weight:600}.barras i{display:block;height:16px;border-radius:8px;background:var(--piel);transform-origin:0 0}.barras b{font:900 1.4rem/1 var(--d)}
+/* vídeo */
+.vid{background:var(--pelo);color:#F2E6DB}
+.vid .g{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:48px;align-items:center}
+.vid video{width:100%;aspect-ratio:9/16;border-radius:22px;background:#000;display:block}
+/* regalo */
+.reg{background:var(--piel-2)}
+.reg .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center}
+.idea{display:inline-block;background:var(--tinta);color:#fff;font-weight:600;font-size:.88rem;border-radius:99px;padding:5px 14px;margin-bottom:14px}
+.reg form{display:grid;gap:12px;margin-top:18px}.reg form label{font-weight:600;font-size:.95rem;display:grid;gap:5px}
+.bono{perspective:1200px}.bono>div{position:relative;aspect-ratio:8/5;border-radius:20px;overflow:hidden;background:linear-gradient(180deg,#3a2115,#8a5533 45%,var(--piel) 75%,#f0c79f);box-shadow:0 24px 50px rgba(60,30,10,.4);transition:transform .25s;color:var(--tinta);padding:7%;display:flex;flex-direction:column;justify-content:flex-end}
+.bono canvas{position:absolute;inset:0;width:100%;height:100%}.bono img{position:absolute;right:5%;top:8%;width:24%}
+.bono b,.bono span{position:relative}.bono b{font:900 clamp(1.7rem,1rem + 3vw,2.9rem)/.95 var(--d)}.bono span{font-weight:600;font-size:.98rem;overflow-wrap:anywhere}
+/* dónde */
+.don .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 56px}
+.estado{display:inline-block;font-weight:700;background:var(--tinta);color:#fff;border-radius:99px;padding:6px 16px;margin-bottom:16px}.estado.ok{background:#0B7A43}
+.hor{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}.hor td,.hor th{padding:9px 0;border-bottom:1px solid var(--linea);text-align:left;font-weight:500;vertical-align:top}.hor td{text-align:right}.hor tr.hoy td,.hor tr.hoy th{font-weight:700}
+address{font-style:normal;margin-bottom:20px}address b{display:block;font:900 1.85rem/1.05 var(--d)}
+.fila-b{display:flex;flex-wrap:wrap;gap:10px}
+details{border-bottom:1px solid var(--linea)}summary{cursor:pointer;font-weight:700;padding:16px 0;min-height:54px}details p{padding-bottom:18px;max-width:60ch}
+footer{background:var(--pelo);color:#CDB9A8;font-size:.9rem;padding-block:36px}footer p+p{margin-top:8px}
+.fija{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;background:rgba(238,241,245,.96);border-top:1px solid var(--linea);padding:10px var(--gr) calc(10px + env(safe-area-inset-bottom,0px)) var(--gl)}
+.fija .btn{padding:0 10px}
+.rv{transition:transform .8s cubic-bezier(.2,.8,.2,1)}.rv.pre{transform:translateY(46px) rotate(.6deg)}
+@media(min-width:861px){.hero .foto{left:57%;height:100%;background-position:80% 18%;-webkit-mask:linear-gradient(90deg,transparent,#000 34%);mask:linear-gradient(90deg,transparent,#000 34%)}.fija{left:auto;right:24px;bottom:24px;border:0;background:transparent;padding:0;grid-template-columns:1fr}.fija .b-pelo{display:none}.fija .btn{padding:0 24px;box-shadow:0 8px 24px rgba(0,0,0,.25)}body{padding-bottom:0}#maq{width:74px}}
+@media(max-width:860px){.kids .g,.ride .g,.rev .g,.don .g,.look .g,.res-b .g,.vid .g,.reg .g{grid-template-columns:minmax(0,1fr)}.vid video{max-width:330px;margin-inline:auto}.datos ul{grid-template-columns:repeat(2,1fr)}.datos li:nth-child(-n+2){display:none}.hero .ctas{display:none}.prueba{display:block}.hero-b{padding-top:clamp(240px,44vh,350px);padding-bottom:28px}.hero h1{font-size:clamp(2.7rem,13vw,3.9rem)}.hero .cita{margin:10px 0}.look h3{min-height:0}.reg .bono{order:-1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cinta div,.poste,.pt::after{animation:none}.rv.pre{transform:none}}
+/* ===== v3 ===== */
+h1,h2,h3{letter-spacing:-.012em}
+h2{font-size:clamp(2.9rem,2rem + 4vw,5.6rem);line-height:.9}
+.lead{font-size:clamp(1.05rem,1rem + .25vw,1.2rem)}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding:.08em .02em .12em;margin:-.08em -.02em -.12em}
+.w>i{display:inline-block;font-style:normal;transition:transform .9s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--k)*55ms)}
+.tx.pre .w>i{transform:translateY(112%) rotate(5deg)}
+.rv.pre{transform:translateY(46px)}
+.ph{overflow:hidden;border-radius:16px;position:relative;background:#2a1810}
+.ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.14) translateY(calc(var(--y,0)*-5%));will-change:transform}
+.ph.cl{transition:clip-path 1.1s cubic-bezier(.16,1,.3,1);clip-path:inset(0)}
+.ph.cl.pre{clip-path:inset(100% 0 0 0)}
+/* carga */
+.carga{position:fixed;inset:0;z-index:90;background:var(--pelo);display:grid;place-items:center;pointer-events:none;animation:sube .7s cubic-bezier(.7,0,.2,1) 1s forwards}
+.carga img{width:132px;animation:entra .8s cubic-bezier(.2,1.4,.4,1)}
+.carga::after{content:"";position:absolute;left:0;right:0;bottom:-18px;height:18px;background:repeating-linear-gradient(115deg,#fff 0 14px,var(--rojo) 14px 28px,#fff 28px 42px,#2456B8 42px 56px)}
+@keyframes sube{to{transform:translateY(-104%);visibility:hidden}}
+@keyframes entra{from{transform:scale(.4) rotate(-120deg);opacity:0}}
+/* barra */
+.barra{position:sticky;top:0;z-index:35;background:rgba(26,15,10,.94);color:#fff;transition:transform .35s}
+.barra.fuera{transform:translateY(-101%)}
+.barra .in{display:flex;align-items:center;gap:14px 22px;min-height:66px;max-width:1280px}
+.barra .marca{margin-right:auto;font-size:1.28rem}
+.barra nav{display:flex;gap:20px;font-weight:600;font-size:.95rem}
+.barra nav a{text-decoration:none;position:relative;padding:8px 0}.barra nav a::after{content:"";position:absolute;left:0;right:0;bottom:3px;height:2px;background:var(--talco);transform:scaleX(0);transform-origin:0 0;transition:transform .3s}.barra nav a:hover::after{transform:scaleX(1)}
+.viva{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.86rem;white-space:nowrap}
+.viva::before{content:"";width:9px;height:9px;border-radius:50%;background:#FF8A80}.viva.ok::before{background:#37D67A;animation:lat 1.6s infinite}
+@keyframes lat{50%{box-shadow:0 0 0 7px rgba(55,214,122,.22)}}
+.hamb{display:none;width:46px;height:46px;border:0;background:transparent;cursor:pointer;position:relative}
+.hamb::before,.hamb::after{content:"";position:absolute;left:10px;right:10px;height:3px;border-radius:2px;background:#fff;top:17px}.hamb::after{top:26px}
+dialog{border:0;padding:0;color:inherit;max-width:none;max-height:none}
+#menu{position:fixed;inset:0;width:100%;height:100%;background:var(--pelo);color:#fff;padding:22px var(--gr) 40px var(--gl)}
+#menu[open]{animation:baja .45s cubic-bezier(.16,1,.3,1)}@keyframes baja{from{transform:translateY(-100%)}}
+#menu a{display:block;font:900 clamp(2.5rem,12vw,3.6rem)/1.16 var(--d);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.16)}
+.cierra{width:52px;height:52px;border:0;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:1.6rem;cursor:pointer;margin-left:auto;display:block}
+/* portada */
+.hero{margin-top:-66px}.hero::before{height:210px}
+.hero .foto{transform:translateY(calc(var(--h,0)*70px)) scale(calc(1 + var(--h,0)*.06))}
+.hero h1{font-size:clamp(3.4rem,2.2rem + 5.4vw,6.8rem)}
+.hero .fl{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}.rapa{margin:0}
+.baja{position:absolute;right:var(--gr);bottom:26px;z-index:3;width:34px;height:56px;border:2px solid var(--tinta);border-radius:20px}.baja::after{content:"";position:absolute;left:50%;top:9px;width:6px;height:12px;margin-left:-3px;border-radius:3px;background:var(--tinta);animation:raton 1.7s infinite}
+@keyframes raton{60%,100%{transform:translateY(22px);opacity:0}}
+/* manifiesto */
+.man{background:var(--pelo);color:#fff;overflow:hidden;padding-block:clamp(90px,13vw,190px)}
+.man p{font:800 clamp(2.15rem,1.3rem + 4.1vw,5rem)/1.04 var(--d);max-width:19ch;position:relative;z-index:2;text-wrap:pretty}
+.man p span{opacity:.2;transition:opacity .25s}.man p span.on{opacity:1}
+.man .ph{position:absolute;z-index:1}
+.man .a{right:5%;top:9%;width:min(25vw,300px);aspect-ratio:3/4}.man .b{right:19%;bottom:8%;width:min(21vw,250px);aspect-ratio:1}.man .c{right:2%;bottom:20%;width:min(13vw,160px);aspect-ratio:4/5}
+/* cortes con scroll */
+.pasa{height:calc(100svh + 9*36svh);padding:0;background:var(--capa)}
+.pasa .fijo{position:sticky;top:0;height:100svh;display:grid;align-items:center;overflow:hidden}
+.pasa .fondo{position:absolute;inset:0;background:linear-gradient(180deg,#2a1810,#8a5533 52%,var(--piel-2));opacity:.0}
+.pasa .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,5vw,80px);align-items:center}
+.pasa h2{margin-bottom:.1em}.pasa .marco{max-width:none;height:min(74svh,680px);aspect-ratio:auto;width:100%}
+.pasa h3{font-size:clamp(2.2rem,1.6rem + 3vw,4.2rem);min-height:0;display:block;margin-top:.35em;color:var(--rojo)}
+.pasa .desc{min-height:3.1em;max-width:34ch;font-size:1.1rem;margin-top:6px}
+.pasa .tiras{grid-template-columns:repeat(10,minmax(0,1fr));gap:5px;margin:4px 0 20px}.pasa .tiras button{border-width:2px;border-radius:7px}
+/* cita paso a paso */
+.paso{height:400svh;padding:0;background:#fff}
+.paso .fijo{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:clamp(14px,3svh,34px)}
+.paso .cab{display:flex;align-items:flex-end;justify-content:space-between;gap:20px}.paso h2{margin:0}
+.reloj{width:clamp(74px,11vw,128px);flex:none}
+.tren{display:flex;gap:clamp(14px,2vw,26px);padding-left:max(var(--gl),calc((100vw - 1120px)/2 + 20px));padding-right:var(--gr);width:max-content;will-change:transform}
+.vag{width:min(76vw,430px);flex:none}.vag .ph{aspect-ratio:4/4.1;max-height:52svh;width:100%}
+.vag h3{font-size:clamp(1.9rem,1.5rem + 1.4vw,2.7rem);margin:16px 0 4px}.vag p{max-width:34ch}
+/* galería */
+.gale{background:var(--capa)}
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:clamp(92px,13vw,172px);gap:clamp(6px,1vw,14px);grid-auto-flow:dense;margin-top:20px}
+.bento button{border:0;padding:0;background:#2a1810;border-radius:14px;overflow:hidden;cursor:zoom-in;position:relative;grid-column:span 2;grid-row:span 2}
+.bento img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.16,1,.3,1)}
+.bento button:hover img{transform:scale(1.07)}
+.bento .x4{grid-column:span 4}.bento .x3{grid-column:span 3}.bento .y3{grid-row:span 3}
+#luz{position:fixed;inset:0;width:100%;height:100%;background:rgba(14,8,5,.96);color:#fff}
+#luz[open]{display:grid;place-items:center;animation:fund .25s}@keyframes fund{from{opacity:0}}
+#luz img{max-width:min(94vw,1200px);max-height:80svh;border-radius:10px;touch-action:pan-y}
+#luz .cierra{position:absolute;right:16px;top:calc(16px + env(safe-area-inset-top,0px))}
+#luz .nav{position:absolute;bottom:calc(22px + env(safe-area-inset-bottom,0px));display:flex;gap:14px;align-items:center;font-weight:600;font-variant-numeric:tabular-nums}#luz .nav button{width:56px;height:56px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;font-size:1.3rem;cursor:pointer}
+/* Garder */
+.yo{background:linear-gradient(180deg,var(--piel-2),var(--piel));overflow:hidden}
+.yo .g{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,6vw,84px);align-items:center}
+.yo .ph{aspect-ratio:4/5}.yo .ph img{object-position:74% 20%}
+.yo blockquote{font:800 clamp(1.8rem,1.3rem + 2.2vw,3rem)/1.03 var(--d);margin:22px 0 26px;max-width:18ch}
+.cif{display:grid;grid-template-columns:repeat(3,auto);gap:10px 34px;justify-content:start}.cif b{display:block;font:900 clamp(2.4rem,2rem + 1.8vw,3.7rem)/1 var(--d);font-variant-numeric:tabular-nums}.cif span{font-size:.92rem;font-weight:500}
+/* poste 3D */
+.polo{height:64px;background:repeating-linear-gradient(115deg,#fff 0 40px,var(--rojo) 40px 80px,#fff 80px 120px,#2456B8 120px 160px);background-position:calc(var(--s,0)*1px) 0;box-shadow:inset 0 18px 22px -12px rgba(0,0,0,.5),inset 0 -18px 22px -12px rgba(0,0,0,.5)}
+/* final */
+.fin{background:linear-gradient(0deg,#3a2115 0%,#8a5533 40%,var(--piel) 66%,var(--piel-2) 100%);text-align:center;overflow:hidden;padding-block:clamp(110px,18vw,230px) clamp(190px,26vw,330px)}
+.fin canvas{position:absolute;inset:0;width:100%;height:100%;transform:scaleY(-1);clip-path:inset(0 0 calc(100% - var(--c,1)*100%) 0)}
+.fin .in{position:relative;z-index:2}.fin h2{font-size:clamp(5rem,3rem + 13vw,13rem);line-height:.82}.fin p{font-size:1.2rem;font-weight:500;margin-bottom:26px}.fin .ctas{justify-content:center}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px;margin-bottom:26px;color:#E8D9CC}footer .cols b{display:block;font:900 1.5rem/1.1 var(--d);color:#fff;margin-bottom:8px}footer .cols a{display:block;padding:5px 0}
+.btn{position:relative;overflow:hidden;transform:translate(var(--mx,0),var(--my,0))}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.28) 50%,transparent 70%);transform:translateX(-110%)}.btn:hover::after{transform:translateX(110%);transition:transform .7s}
+.vag,.bento button,.ticket{transition:transform .35s}
+.lang button{min-width:38px}
+@media(min-width:861px){.hero .foto{background-position:80% 18%}.bento{grid-auto-rows:clamp(110px,11vw,160px)}}
+@media(max-width:1080px){.barra nav{display:none}.hamb{display:block}}
+@media(max-width:860px){
+.barra .in{gap:8px;min-height:60px}.barra .marca span{display:none}.hero{margin-top:-60px}.baja{display:none}.viva{font-size:.8rem}
+.man .a{opacity:.5;right:-8%;top:4%;width:46vw}.man .b{opacity:.5;right:34%;bottom:3%;width:38vw}.man .c{opacity:.55;right:-4%;bottom:12%;width:30vw}.man p{text-shadow:0 2px 18px rgba(26,15,10,.8)}
+.pasa .fijo{align-items:start;padding-top:74px}.pasa .g{grid-template-columns:minmax(0,1fr);gap:12px}.pasa .marco{height:calc(100svh - 462px);min-height:230px;order:-1}.pasa .marco img{object-position:50% 22%}.pasa h2{font-size:2.5rem}.pasa .lead{display:none}.pasa h3{font-size:2.1rem;margin-top:0}.pasa .desc{min-height:2.9em;font-size:1rem;margin:2px 0}.pasa .tiras{margin-bottom:10px}.escala{margin-top:4px}input[type=range]{height:44px}
+.paso .fijo{justify-content:flex-start;padding-top:86px}.vag .ph{max-height:44svh}
+.bento{grid-auto-rows:23vw}.bento button{grid-column:span 3}.bento .x4{grid-column:span 6}.bento .x3{grid-column:span 3}
+.yo .g{grid-template-columns:minmax(0,1fr)}.yo .ph{max-height:64svh}
+footer .cols{grid-template-columns:minmax(0,1fr)}.polo{height:40px}}
+@media(prefers-reduced-motion:reduce){.carga{display:none}.ph img{transform:none}.tx.pre .w>i,.rv.pre{transform:none}.ph.cl.pre{clip-path:none}.man p span{opacity:1}.baja::after{animation:none}.pasa,.paso{height:auto}.pasa .fijo,.paso .fijo{position:static;height:auto;padding-block:60px}.tren{overflow-x:auto;width:100%}}
+.w{padding:.1em .07em .26em;margin:-.1em -.07em -.26em}
+.baja{right:auto;left:50%;margin-left:-17px}
+.estre{margin-top:44px}
+@media(max-width:860px){.pasa .marco{height:calc(100svh - 500px)}.vag .ph{aspect-ratio:4/5;max-height:54svh}}
+</style>
+</head>
+<body>
+<div class="carga" aria-hidden="true"><img src="img/logo.webp" alt=""></div>
+<div class="poste" aria-hidden="true" id="poste"></div>
+<div class="muestra" data-i="demo">Muestra hecha por Faro para Garder. No es la web oficial.</div>
+<div class="barra" id="barra"><div class="in"><a class="marca" href="#inicio"><img src="img/logo.webp" alt="Premium Barber Shop Afro" width="46" height="46"><span>Premium Barber Shop Afro</span></a>
+<nav aria-label="Secciones"><a href="#cortes" data-i="n1">Cortes</a><a href="#reserva" data-i="n2">Precios</a><a href="#local" data-i="n3">El local</a><a href="#garder" data-i="n4">Garder</a><a href="#ride" data-i="n5">Te recogemos</a><a href="#donde" data-i="n6">Dónde</a></nav>
+<span class="viva" id="viva"></span>
+<div class="lang" role="group" aria-label="Idioma"><button id="b-es" aria-pressed="true">ES</button><button id="b-ca" aria-pressed="false">CA</button><button id="b-en" aria-pressed="false">EN</button></div>
+<button class="hamb" id="hamb" type="button" aria-label="Menú"></button></div></div>
+<dialog id="menu"><button class="cierra" type="button" id="menu-x" aria-label="Cerrar">✕</button><a href="#cortes" data-i="n1">Cortes</a><a href="#cita" data-i="n7">Tu cita</a><a href="#reserva" data-i="n2">Precios</a><a href="#local" data-i="n3">El local</a><a href="#garder" data-i="n4">Garder</a><a href="#ride" data-i="n5">Te recogemos</a><a href="#regalo" data-i="n8">Regala</a><a href="#donde" data-i="n6">Dónde</a></dialog>
+<header class="hero" id="inicio">
+<div class="foto" role="img" aria-label="Garder en su barbería"></div>
+<canvas id="rizo" aria-hidden="true"></canvas>
+<svg id="maq" viewBox="0 0 120 300" aria-hidden="true"><g transform="rotate(180 60 150)"><rect x="26" y="70" width="68" height="220" rx="30" fill="#20130D"/><rect x="38" y="120" width="44" height="120" rx="18" fill="#3b2519"/><rect x="52" y="140" width="16" height="52" rx="8" fill="#FFD447"/><path d="M22 52H98L90 80H30Z" fill="#C9CED6"/><path d="M18 14H102V44H18Z" fill="#E7EAEE"/><path d="M20 0h4v16h-4zm9 0h4v16h-4zm9 0h4v16h-4zm9 0h4v16h-4zm9 0h4v16h-4zm9 0h4v16h-4zm9 0h4v16h-4zm9 0h4v16h-4zm9 0h4v16h-4z" fill="#8C95A3"/></g></svg>
+<div class="in">
+<div class="hero-b">
+<div class="fl"><button class="rapa" id="rapa" type="button"><span data-i="rapa">Pasa la máquina con el dedo</span></button><button class="rapa" id="son" type="button" aria-pressed="false"><span data-i="son">Con sonido</span></button></div>
+<h1 class="tx" data-i="h1">Pelo afro y rizado, cortado sin prisa</h1>
+<p class="cita"><span data-i="sub">Más de 28 años de oficio. Una cita, una silla y 45 minutos que son solo tuyos.</span></p>
+<p class="prueba" data-i="prueba">5,0 ★ · 1.028 reseñas en Google</p>
+<div class="ctas"><a class="btn b-pelo" href="#reserva"><span data-i="reservar">Reservar cita</span></a><a class="btn b-borde" href="#cortes"><span data-i="vercortes">Elegir mi corte</span></a></div>
+</div></div><span class="baja" aria-hidden="true"></span></header>
+<div class="datos"><div class="in"><ul>
+<li><b>5,0 ★</b><span data-i="d1">nota en Google</span></li><li><b data-n="1028">1.028</b><span data-i="d2">reseñas en Google</span></li><li><b data-i="d3n">+28 años</b><span data-i="d3">de experiencia</span></li><li><b data-i="d4n">Con cita</b><span data-i="d4">un cliente, su tiempo</span></li>
+</ul></div></div>
+<div class="cinta" aria-hidden="true"><div id="cinta"></div></div>
+<main>
+<section class="man" id="man"><div class="ph a" data-v="1.6"><img data-src="diseno" alt=""></div><div class="ph b" data-v="-1.1"><img data-src="sillon" alt=""></div><div class="ph c" data-v="2.3"><img data-src="poste" alt=""></div><div class="in"><p id="man-t" data-i="man">Aquí no se corta deprisa. Primero se mira tu pelo y se mira tu cara. Después se decide el corte. Y entonces sí: máquina, navaja y cuarenta y cinco minutos para ti.</p></div></section>
+
+
+<section class="pasa" id="cortes"><div class="fijo"><div class="in"><div class="g">
+<div class="marco" id="marco"><span class="n" id="marco-n"></span></div>
+<div><h2 class="tx" data-i="l_h">De rizo a piel</h2><p class="lead" data-i="l_p">Diez cortes de Garder, del más largo al más corto. Baja y mira cómo cae el pelo.</p>
+<h3 id="corte-n"></h3><p class="desc" id="corte-d"></p>
+<div class="escala"><span data-i="l_l">Largo</span><span data-i="l_c">Corto</span></div>
+<input type="range" id="guia" min="0" max="9" step="1" value="0" aria-label="Largo del corte">
+<div class="tiras" id="tiras"></div>
+<button class="btn b-pelo" id="quiero" type="button"><span data-i="l_b">Quiero este corte</span></button></div>
+</div></div></div></section>
+
+<section class="paso" id="cita"><div class="fijo"><div class="in cab" style="width:100%"><h2 class="tx" data-i="c_h">Así es tu cita</h2><svg class="reloj" viewBox="-60 -60 120 120" aria-hidden="true"><circle r="52" fill="none" stroke="#E3E8EF" stroke-width="10"/><circle id="rj" r="52" fill="none" stroke="#D83A34" stroke-width="10" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" transform="rotate(-90)"/><text id="rj-t" y="11" text-anchor="middle" font-family="Big Shoulders Display,Arial Narrow,sans-serif" font-weight="900" font-size="34" fill="#20130D">0</text></svg></div>
+<div class="tren" id="tren">
+<article class="vag"><div class="ph"><img data-src="barra" alt=""></div><h3 data-i="c1">Te invitamos</h3><p data-i="c1p">Café, zumo, refresco, agua o cerveza. Y chuches para el peque.</p></article>
+<article class="vag"><div class="ph"><img data-src="estudio" alt=""></div><h3 data-i="c2">Pones tu música</h3><p data-i="c2p">Un iPad en cada silla. Tu lista, tu serie o el karaoke de la pared.</p></article>
+<article class="vag"><div class="ph"><img data-src="sillas" alt=""></div><h3 data-i="c3">Miramos tu pelo</h3><p data-i="c3p">Tu cabello y tus facciones deciden. Lo hablamos antes de encender la máquina.</p></article>
+<article class="vag"><div class="ph"><img data-src="mostrador" alt=""></div><h3 data-i="c4">Cortamos</h3><p data-i="c4p">Fade, contorno, barba y cejas. En invierno, vapor para relajar la piel.</p></article>
+<article class="vag"><div class="ph"><img data-src="degradado" alt=""></div><h3 data-i="c5">Te lo llevas puesto</h3><p data-i="c5p">Y en el móvil: si quieres, grabamos el proceso y te lo enviamos.</p></article>
+</div></div></section>
+
+<section class="res-b" id="reserva"><div class="in"><h2 class="tx" data-i="p_h">Elige servicio, día y listo</h2><div class="g">
+<div class="tabla" id="tabla">
+<label class="fila"><input type="radio" name="srv" id="s-adulto" value="0" checked><b data-i="s1">Corte adulto premium</b><span class="p">50 €</span><small data-i="s1p">Afro, rizado y todo tipo de texturas. Fade con una graduación suave, sin escalones.</small><span class="m">45 min</span></label>
+<label class="fila"><input type="radio" name="srv" id="s-barba" value="1"><b data-i="s2">Corte y barba premium</b><span class="p">70 €</span><small data-i="s2p">Tu corte y afeitado con cuchilla o, si tienes la piel sensible, con máquina en seco.</small><span class="m">60 min</span></label>
+<label class="fila"><input type="radio" name="srv" id="s-nino" value="2"><b data-i="s3">Corte infantil</b><span class="p">35 €</span><small data-i="s3p">Con sillón propio, consola y mucha paciencia.</small><span class="m">30 min</span></label>
+<label class="fila"><input type="radio" name="srv" id="s-afeitado" value="3"><b data-i="s4">Afeitado premium</b><span class="p">30 €</span><small data-i="s4p">A navaja, para un acabado limpio, o con máquina si lo prefieres.</small><span class="m">30 min</span></label>
+<label class="fila"><input type="checkbox" id="s-cejas"><b data-i="s5">Cejas con cuchilla</b><span class="p">+20 €</span><small data-i="s5p">Perfiladas y sin dolor. Añádelas a tu corte.</small><span class="m">+10 min</span></label>
+</div>
+<div class="ticket" id="ticket"><h3 id="t-n"></h3><p id="t-c"></p><div class="tot"><span id="t-m"></span><b id="t-p"></b></div><p data-i="t_d">¿Qué día te va bien?</p><div class="dias" id="dias"></div>
+<a class="btn b-talco" id="t-cal" href="#"></a><a class="btn wa" id="t-wa" href="#"><span data-i="t_wa">Pedirla por WhatsApp</span></a></div>
+</div></div></section>
+
+<section class="tour" id="local"><div class="in"><h2 class="tx" data-i="v_h">Entra, estás en tu casa</h2><p class="lead" data-i="v_p">Toca los puntos y mira qué te espera.</p>
+<div class="visor" id="visor"><div><img src="img/local.webp" alt="Interior de la barbería" loading="lazy"><span id="pts"></span></div></div>
+<div class="ficha" aria-live="polite"><h3 id="f-n"></h3><p class="lead" id="f-p"></p></div><div class="puntos" id="puntos"></div></div></section>
+
+<section class="gale" id="fotos"><div class="in"><h2 class="tx" data-i="ga_h">La barbería, de cerca</h2><p class="lead" data-i="ga_p">Toca una foto para verla grande.</p><div class="bento" id="bento"></div></div></section>
+<div class="polo" data-s aria-hidden="true"></div>
+<section class="yo" id="garder"><div class="in g"><div class="ph cl"><img data-src="garder" alt="Garder en la barbería"></div><div><h2 class="tx" data-i="y_h">Garder Mera Mañón</h2><p class="lead" data-i="y_p">Barbero. Especialista en afro y rizado, y en cualquier pelo que se siente en su silla.</p><blockquote class="tx" data-i="cita">«Con cada cliente prefiero la calidad sobre la cantidad.»</blockquote><div class="cif"><div><b data-n="28" data-p="+">+28</b><span data-i="y1">años de oficio</span></div><div><b data-n="1028">1.028</b><span data-i="d2">reseñas en Google</span></div><div><b data-n="45" data-q="′">45′</b><span data-i="y3">para ti</span></div></div></div></div></section>
+
+<section class="kids"><div class="in g">
+<div class="rv"><h2 data-i="k_h">Aquí los peques conducen</h2><p class="lead" data-i="k_p">Tú te cortas el pelo y tu peque coge el volante. Cuando le toca, tiene su propio sillón.</p>
+<ul><li data-i="k1">Sillón de Doraemon</li><li data-i="k2">PlayStation 5 Pro con volante</li><li data-i="k3">iPad y tele delante de la silla</li></ul>
+<button class="btn b-pelo" id="k-b" type="button"><span data-i="k_b">Reservar corte infantil · 35 €</span></button></div>
+<div><div class="carre" id="carre"><div class="tro"></div><div class="via" id="via"></div><span class="sc" id="sc">0</span>
+<svg id="kart" viewBox="0 0 60 100" aria-hidden="true"><rect x="2" y="14" width="12" height="24" rx="5" fill="#111"/><rect x="46" y="14" width="12" height="24" rx="5" fill="#111"/><rect x="2" y="64" width="12" height="26" rx="5" fill="#111"/><rect x="46" y="64" width="12" height="26" rx="5" fill="#111"/><path d="M18 8Q30-4 42 8L48 60 46 92Q30 100 14 92L12 60Z" fill="#D83A34"/><circle cx="30" cy="52" r="13" fill="#FFD447"/><rect x="20" y="24" width="20" height="9" rx="4" fill="#fff"/></svg>
+<div class="go" id="go"><b data-i="j_t">Conduce tú también</b><span data-i="j_p">Esquiva los conos y recoge los peines.</span><button class="btn b-talco" id="go-b" type="button"><span data-i="j_b">Jugar</span></button></div></div>
+<div class="mandos"><button type="button" id="iz" aria-label="Izquierda">←</button><button type="button" id="de" aria-label="Derecha">→</button></div></div>
+</div></section>
+
+<section class="ride" id="ride"><div class="in g">
+<div><h2 class="tx" data-i="r_h">Te vamos a buscar</h2><p class="lead" data-i="r_p">Se llama Garder Ride. Si estás a menos de 3 km o llegas desde el aeropuerto, te recogemos gratis. Solo pagas tu corte.</p>
+<div class="calc"><label for="zona" data-i="r_z">¿Dónde estás?</label><select id="zona"></select><output id="r-o" aria-live="polite"></output><button class="btn b-borde" id="geo" type="button" style="margin-top:10px"><span data-i="r_g">Usar mi ubicación</span></button></div>
+<div class="horas"><b data-i="r_m">Mañana</b><span data-i="r_m1">10:30 recogida</span><span data-i="r_m2">13:30 regreso</span><b data-i="r_t">Tarde</b><span data-i="r_t1">16:30 recogida</span><span data-i="r_t2">21:00 regreso</span></div>
+<p class="lead" data-i="r_pk">¿Vienes en coche? Plaza de parking incluida con el corte, con reserva previa.</p><br><a class="btn wa" id="r-wa" href="#"><span data-i="r_b">Pedir recogida</span></a>
+<small data-i="r_s">Plazas limitadas. Primero reserva tu cita y después escríbenos para organizarlo. La distancia es aproximada, en línea recta, y tu ubicación no sale de tu móvil.</small></div>
+<svg viewBox="0 0 460 430" role="img" aria-label="Zona de recogida"><circle cx="240" cy="205" r="165" fill="#3a2115" stroke="#FFD447" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0 240 205" to="360 240 205" dur="60s" repeatCount="indefinite"/></circle><path id="r-l" d="M240 205L240 205" stroke="#FFD447" stroke-width="5" stroke-linecap="round"/><g id="r-d"><circle r="13" fill="#D83A34" stroke="#fff" stroke-width="4"/></g><circle cx="240" cy="205" r="17" fill="#fff"/><circle cx="240" cy="205" r="7" fill="#1A0F0A"/><text x="240" y="178" text-anchor="middle" fill="#fff" font-family="Big Shoulders Display,Arial Narrow,sans-serif" font-weight="800" font-size="25">Parlament 36-38</text><text x="240" y="352" text-anchor="middle" fill="#FFD447" font-family="Big Shoulders Display,Arial Narrow,sans-serif" font-weight="900" font-size="34">3 km</text></svg>
+</div></section>
+
+<section class="rev"><div class="in"><h2 class="tx" data-i="q_h">Lo dicen 1.028 reseñas</h2><div class="g"><div><div class="nota">5,0</div><div class="estre" id="estre"></div></div>
+<div><blockquote data-i="q">«Fantástica barbería, gran persona y muy profesional.»</blockquote><p class="q" data-i="q2">Reseña de Google. Hay 1.028 (visto el 1 de diciembre de 2026).</p>
+<ul class="barras"><li><span data-i="t1">Música</span><i style="width:100%"></i><b>59</b></li><li><span data-i="t2">Bebida</span><i style="width:95%"></i><b>56</b></li><li><span data-i="t3">Servicio</span><i style="width:93%"></i><b>55</b></li></ul>
+<p class="q" data-i="t4" style="margin:-8px 0 18px">Reseñas que hablan de cada cosa, según Google.</p>
+<a class="btn b-borde" href="https://www.google.com/maps/search/?api=1&query=Barber%20Shop%20Barcelona%20Premium%20Afro%20Carrer%20del%20Parlament%2036" target="_blank" rel="noopener"><span data-i="q_b">Leer las reseñas</span></a></div></div></div></section>
+
+<section class="vid"><div class="in g"><video id="vid" src="/media/premium-barber-shop.mp4" poster="img/poster.webp" playsinline controls preload="metadata"></video>
+<div class="rv"><h2 data-i="vd_h">La barbería en 31 segundos</h2><p class="lead" data-i="vd_p">La recogida, la música, los peques y los cortes de Garder. Dale al play.</p><br><button class="btn b-talco" id="comp" type="button"><span data-i="vd_b">Compartir con un amigo</span></button><p id="comp-o" aria-live="polite" style="margin-top:10px"></p></div></div></section>
+
+<section class="reg" id="regalo"><div class="in"><span class="idea" data-i="g_i">Idea de Faro para esta Navidad</span><h2 class="tx" data-i="g_h">Regala un corte</h2><div class="g">
+<form id="reg-f"><label><span data-i="g_1">Para</span><input class="campo" id="g-para" maxlength="22" value="Leo"></label><label><span data-i="g_2">De parte de</span><input class="campo" id="g-de" maxlength="22" value="Marta"></label><label><span data-i="g_3">Qué le regalas</span><select id="g-srv"></select></label><button class="btn wa" type="submit"><span data-i="g_b">Pedir el bono por WhatsApp</span></button><small data-i="g_s">Se paga en la barbería o como diga Garder.</small></form>
+<div class="bono" id="bono"><div><canvas id="bono-c"></canvas><img src="img/logo.webp" alt=""><b id="bo-n"></b><span id="bo-p"></span><span id="bo-d"></span></div></div></div></div></section>
+
+<section class="don" id="donde"><div class="in g">
+<div><h2 class="tx" data-i="h_h">Horario</h2><span class="estado" id="estado"></span><table class="hor"><tbody id="hor"></tbody></table></div>
+<div><h2 class="tx" data-i="dn_h">Dónde</h2><address><b>Carrer del Parlament, 36-38</b>08015 Barcelona · Sant Antoni<br>722 75 30 69</address>
+<div class="fila-b"><a class="btn b-pelo" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Barber%20Shop%20Barcelona%20Premium%20Afro%20Carrer%20del%20Parlament%2036%20Barcelona"><span data-i="dn_b">Cómo llegar</span></a><a class="btn b-borde" id="vcf" download="Premium_Barber_Shop_Afro.vcf" href="#"><span data-i="dn_c">Guardar contacto</span></a></div>
+<div style="margin-top:28px"><details><summary data-i="f1">¿Solo cortáis pelo afro?</summary><p data-i="f1p">No. Somos especialistas en afro y rizado, y trabajamos todo tipo de texturas.</p></details><details><summary data-i="f2">¿Hace falta reservar?</summary><p data-i="f2p">Sí, atendemos con cita. Elige servicio y día arriba, o escríbenos por WhatsApp.</p></details><details><summary data-i="f3">¿Puedo venir con mi hijo?</summary><p data-i="f3p">Claro. Tiene sillón propio, PlayStation 5 con volante e iPad. Su corte dura 30 minutos y cuesta 35 €.</p></details><details><summary data-i="f4">¿Me recogéis?</summary><p data-i="f4p">Sí, gratis, si estás a menos de 3 km o llegas desde el aeropuerto. Las plazas son limitadas: reserva tu cita y después escríbenos.</p></details></div></div>
+</div></section>
+<section class="fin" id="fin"><canvas id="rizo2" aria-hidden="true"></canvas><div class="in"><h2 class="tx" data-i="z_h">¿Te toca?</h2><p data-i="z_p">Elige tu hora. El resto corre de nuestra cuenta.</p><div class="ctas"><a class="btn b-pelo" href="#reserva"><span data-i="reservar">Reservar cita</span></a><a class="btn wa" id="z-wa" href="#">WhatsApp</a></div></div></section>
+</main>
+<footer><div class="in"><div class="cols"><div><b>Premium Barber Shop Afro</b>Carrer del Parlament, 36-38<br>08015 Barcelona · Sant Antoni<br>722 75 30 69</div><div><b data-i="ft1">La barbería</b><a href="#cortes" data-i="n1">Cortes</a><a href="#reserva" data-i="n2">Precios</a><a href="#local" data-i="n3">El local</a></div><div><b data-i="ft2">Síguenos</b><a href="https://www.instagram.com/premiumbarbershop03/">Instagram</a><a href="https://www.google.com/maps/search/?api=1&query=Barber%20Shop%20Barcelona%20Premium%20Afro%20Carrer%20del%20Parlament%2036">Google</a></div></div><p data-i="legal">Aviso legal, privacidad y cookies: con los datos del negocio, antes de publicar.</p></div></footer>
+<dialog id="luz"><button class="cierra" id="luz-x" type="button" aria-label="Cerrar">✕</button><img id="luz-i" src="" alt=""><div class="nav"><button type="button" id="luz-a" aria-label="Anterior">←</button><span id="luz-n"></span><button type="button" id="luz-b" aria-label="Siguiente">→</button></div></dialog>
+<nav class="fija" aria-label="Reservar"><a class="btn b-pelo" href="#reserva"><span data-i="reservar2">Reservar</span></a><a class="btn wa" id="f-wa" href="#">WhatsApp</a></nav>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},RM=matchMedia('(prefers-reduced-motion:reduce)').matches,L='es';
+var IMG={"afro-corto": "img/afro-corto.webp", "afro-medio": "img/afro-medio.webp", "barra": "img/barra.webp", "clasico": "img/clasico.webp", "degradado": "img/degradado.webp", "diseno": "img/diseno.webp", "doraemon": "img/doraemon.webp", "estudio": "img/estudio.webp", "garder": "img/garder.webp", "local2": "img/local2.webp", "local3": "img/local3.webp", "mostrador": "img/mostrador.webp", "planta": "img/planta.webp", "poste": "img/poste.webp", "rapado": "img/rapado.webp", "rastas-recogidas": "img/rastas-recogidas.webp", "rastas": "img/rastas.webp", "rasurado": "img/rasurado.webp", "silla": "img/silla.webp", "sillas": "img/sillas.webp", "sillon": "img/sillon.webp", "sofa": "img/sofa.webp", "texturizado": "img/texturizado.webp", "vapor": "img/vapor.webp", "volante": "img/volante.webp"};
+var PAR=[],T=function(es,en){return L==='es'?es:L==='en'?en:PAR.reduce(function(s,p){return s.split(p[0]).join(p[1])},es)};
+var CAL='https://calendly.com/gardermeramanon/premiumbarbershop',WA='https://wa.me/34722753069?text=';
+var wa=function(s){return WA+encodeURIComponent('WEB – '+s)};
+var CUTS=[['rastas-recogidas','Rastas recogidas','Tied-up locs'],['rastas','Rastas sueltas','Loose locs'],['afro-medio','Afro medio','Mid afro'],['afro-corto','Afro corto','Short afro'],['texturizado','Texturizado','Textured'],['diseno','Diseño','Hair design'],['degradado','Degradado','Fade'],['clasico','Peinado atrás','Slicked back'],['rapado','Rapado','Buzz cut'],['rasurado','Rasurado','Close shave']];
+var SRV=[['Corte adulto premium','Premium adult cut',50,45],['Corte y barba premium','Premium cut and beard',70,60],['Corte infantil','Kids cut',35,30],['Afeitado premium','Premium shave',30,30]];
+var PTS=[[76,67,'Tu silla','Your chair','45 minutos para ti, sin prisa y con las estaciones limpias entre cliente y cliente.','45 minutes just for you, no rush, with every station cleaned between clients.'],[22.2,30.4,'Karaoke','Karaoke','Pantallas, micro y altavoces. Si te animas.','Screens, a mic and speakers. If you dare.'],[95,55,'Tu música','Your music','Un iPad en cada silla: YouTube, Netflix o lo que quieras.','An iPad at every chair: YouTube, Netflix or whatever you like.'],[64,62.7,'Algo de beber','Something to drink','Café, zumo, refresco, agua o cerveza, y chuches. Gratis.','Coffee, juice, soft drinks, water or beer, and sweets. Free.'],[19,65,'Vapor en invierno','Steam in winter','Relaja, hidrata y limpia la piel, y evita irritaciones.','Relaxes, hydrates and cleans the skin, and prevents irritation.'],[44.5,83,'Sillón de Doraemon','Doraemon chair','El de los peques, personalizado.','The kids’ own chair, custom made.'],[14,93,'Volante de PS5','PS5 wheel','PlayStation 5 Pro con simulador de volante.','PlayStation 5 Pro with a driving wheel.']];
+var ZON=[['Sant Antoni','Sant Antoni',41.3797,2.1597],['Poble-sec','Poble-sec',41.3733,2.16],['El Raval','El Raval',41.3797,2.1685],['Barri Gòtic','Gothic Quarter',41.3828,2.1769],['Eixample Esquerra','Eixample Left',41.388,2.155],['Hostafrancs','Hostafrancs',41.3753,2.144],['El Born','El Born',41.385,2.182],['Barceloneta','Barceloneta',41.3797,2.1894],['Sants','Sants',41.3755,2.136],['Gràcia','Gràcia',41.403,2.156],['Les Corts','Les Corts',41.385,2.129],['Sagrada Família','Sagrada Família',41.4036,2.1744],['Poblenou','Poblenou',41.4036,2.203]];
+var EN={demo:'Sample made by Faro for Garder. Not the official website.',rapa:'Run the clipper with your finger',h1:'Afro and curly hair, cut without the rush',cita:'“With every client, I choose quality over quantity.”',prueba:'5.0 ★ · 1,028 Google reviews',reservar:'Book now',vercortes:'Choose my cut',reservar2:'Book',d1:'rating on Google',d2:'Google reviews',d3n:'28+ years',d3:'of experience',d4n:'By appointment',d4:'one client, their own time',l_h:'How do you want it?',l_l:'Long',l_c:'Short',l_b:'I want this one',p_h:'Prices and booking',s1:'Premium adult cut',s1p:'Afro, curly and every texture. Fades with a smooth blend, no steps.',s2:'Premium cut and beard',s2p:'Your cut plus a razor shave or, for sensitive skin, a dry machine shave.',s3:'Kids cut',s3p:'Their own chair, a console and plenty of patience.',s4:'Premium shave',s4p:'With a straight razor for a clean finish, or a machine if you prefer.',s5:'Razor eyebrows',s5p:'Shaped and pain-free. Add them to your cut.',t_d:'Which day suits you?',t_wa:'Book on WhatsApp',v_h:'Come in',v_p:'Tap the dots. It all comes with your cut.',k_h:'Here, kids do the driving',k_p:'You get your cut while your kid takes the wheel. When it is their turn, they have their own chair.',k1:'Doraemon chair',k2:'PlayStation 5 Pro with steering wheel',k3:'iPad and TV in front of the chair',k_b:'Book a kids cut · 35 €',j_t:'Your turn to drive',j_p:'Dodge the cones and grab the combs.',j_b:'Play',r_p:'Within 3 km, or arriving from the airport? We pick you up for free. You only pay for your cut.',r_z:'Where are you?',r_g:'Use my location',r_m:'Morning',r_m1:'10:30 pick-up',r_m2:'13:30 return',r_t:'Afternoon',r_t1:'16:30 pick-up',r_t2:'21:00 return',r_pk:'Driving? A parking space is included with your cut, if you book it in advance.',r_b:'Ask for a pick-up',r_s:'Limited places. Book your appointment first, then message us to arrange it. The distance is approximate, in a straight line, and your location never leaves your phone.',q:'“Fantástica barbería, gran persona y muy profesional.”',q2:'Google review, in Spanish. There are 1,028 (seen on 1 December 2026).',t1:'Music',t2:'Drinks',t3:'Service',t4:'Reviews that mention each one, according to Google.',q_b:'Read the reviews',vd_h:'The barbershop in 31 seconds',vd_p:'The pick-up, the music, the kids and Garder’s cuts. Press play.',vd_b:'Share with a friend',g_i:'Faro’s idea for this Christmas',g_h:'Give a haircut',g_1:'For',g_2:'From',g_3:'Your gift',g_b:'Ask for the gift card on WhatsApp',g_s:'Pay at the barbershop, or as Garder tells you.',h_h:'Opening hours',dn_h:'Where',dn_b:'Get directions',dn_c:'Save contact',f1:'Do you only cut afro hair?',f1p:'No. We specialise in afro and curly hair, and we work with every texture.',f2:'Do I need to book?',f2p:'Yes, by appointment. Pick a service and a day above, or message us on WhatsApp.',f3:'Can I bring my child?',f3p:'Of course. They get their own chair, a PlayStation 5 with a steering wheel and an iPad. Kids cuts take 30 minutes and cost 35 €.',f4:'Will you pick me up?',f4p:'Yes, for free, if you are within 3 km or arriving from the airport. Places are limited: book first, then message us.',legal:'Legal notice, privacy and cookies: with the business details, before publishing.'};
+var ES={},els=[].slice.call(document.querySelectorAll('[data-i]'));els.forEach(function(e){ES[e.dataset.i]=e.textContent});
+function ir(id){$(id).scrollIntoView({behavior:RM?'auto':'smooth'})}
+
+/* horario */
+var H=[null,[[630,855],[990,1260]],[[990,1260]],[[990,1260]],[[630,855],[990,1260]],[[630,855],[990,1260]],[[630,840]]];
+var D={ca:['Diumenge','Dilluns','Dimarts','Dimecres','Dijous','Divendres','Dissabte'],es:['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'],en:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday']};
+function hm(m){return Math.floor(m/60)+':'+('0'+m%60).slice(-2)}
+function ahora(){var o={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Madrid',weekday:'short',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){o[x.type]=x.value});return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(o.weekday),m:+o.hour*60+ +o.minute,y:+o.year,mo:+o.month,da:+o.day}}
+function horario(){var n=ahora(),h='';[1,2,3,4,5,6,0].forEach(function(d){var t=H[d]?H[d].map(function(r){return hm(r[0])+' – '+hm(r[1])}).join('<br>'):T('Cerrado','Closed');h+='<tr'+(d===n.d?' class="hoy"':'')+'><th scope="row">'+D[L][d]+'</th><td>'+t+'</td></tr>'});$('hor').innerHTML=h;
+var e=$('estado'),ab=(H[n.d]||[]).filter(function(r){return n.m>=r[0]&&n.m<r[1]})[0];e.className='estado'+(ab?' ok':'');$('viva').className='viva'+(ab?' ok':'');$('viva').textContent=ab?T('Abierto','Open'):T('Cerrado','Closed');if(ab){e.textContent=T('Abierto hasta las ','Open until ')+hm(ab[1]);return}
+for(var k=0;k<8;k++){var d=(n.d+k)%7,r=(H[d]||[]).filter(function(x){return k>0||x[0]>n.m})[0];if(r){e.textContent=T('Cerrado · abre '+(k===0?'hoy':k===1?'mañana':'el '+D.es[d].toLowerCase())+' a las '+hm(r[0]),'Closed · opens '+(k===0?'today':k===1?'tomorrow':'on '+D.en[d])+' at '+hm(r[0]));return}}}
+
+/* cortes */
+var iC=0,zz=1,elegido=null,dSel=null;
+$('cinta').innerHTML=(function(){var a=['garder','sillas','local2'].concat(CUTS.map(function(c){return c[0]}));return a.concat(a).map(function(n){return '<img src="'+IMG[n]+'" alt="">'}).join('')})();
+CUTS.forEach(function(c,i){var m=document.createElement('img');m.src=IMG[c[0]];m.id='ci'+i;m.alt=c[1];m.style.clipPath=i===0?'inset(0)':'inset(0 0 100% 0)';$('marco').appendChild(m);var b=document.createElement('button');b.type='button';b.innerHTML='<img src="'+IMG[c[0]]+'" alt="">';b.setAttribute('aria-label',c[1]);b.onclick=function(){aCorte(i)};$('tiras').appendChild(b)});
+function corte(i,ini){if(i===iC&&!ini)return;var baja=i>iC,m=$('ci'+i);m.style.transition='none';m.style.zIndex=++zz;if(!ini){m.style.clipPath=baja?'inset(0 0 100% 0)':'inset(100% 0 0 0)';void m.offsetWidth}m.style.transition='';m.style.clipPath='inset(0)';iC=i;$('guia').value=i;$('marco-n').style.zIndex=zz+1;$('marco-n').textContent=(i+1)+' / '+CUTS.length;$('corte-n').textContent=T(CUTS[i][1],CUTS[i][2]);$('corte-d').textContent=DES[L][i];if(!ini&&!RM)$('corte-n').animate([{transform:'translateY(18px)',opacity:0},{transform:'none',opacity:1}],{duration:380,easing:'cubic-bezier(.16,1,.3,1)'});[].forEach.call($('tiras').children,function(b,k){b.setAttribute('aria-pressed',k===i)});ticket()}
+$('guia').oninput=function(){aCorte(+this.value)};
+(function(){var x0=null;$('marco').addEventListener('pointerdown',function(e){x0=e.clientX;e.preventDefault()});addEventListener('pointerup',function(e){if(x0===null)return;var d=e.clientX-x0;x0=null;if(Math.abs(d)>36)aCorte(Math.max(0,Math.min(9,iC+(d<0?1:-1))))})})();
+$('quiero').onclick=function(){elegido=iC;ticket();ir('reserva')};
+
+/* reserva */
+function dias(){var n=ahora(),base=Date.UTC(n.y,n.mo-1,n.da,12),o=[];for(var k=0;k<16&&o.length<9;k++){var x=new Date(base+k*864e5),d=x.getUTCDay();if(!H[d])continue;if(k===0&&n.m>H[d][H[d].length-1][1]-45)continue;o.push({iso:x.toISOString().slice(0,10),d:d,n:x.getUTCDate()})}if(!dSel||!o.some(function(q){return q.iso===dSel.iso}))dSel=o[0];$('dias').innerHTML='';o.forEach(function(q){var b=document.createElement('button');b.type='button';b.innerHTML='<small>'+D[L][q.d].slice(0,3)+'</small>'+q.n;b.setAttribute('aria-pressed',q.iso===dSel.iso);b.setAttribute('aria-label',D[L][q.d]+' '+q.n);b.onclick=function(){dSel=q;[].forEach.call($('dias').children,function(z){z.setAttribute('aria-pressed',z===b)});ticket()};$('dias').appendChild(b)})}
+function ticket(){if(!dSel)return;var s=SRV[+document.querySelector('[name=srv]:checked').value],c=$('s-cejas').checked,nm=T(s[0],s[1])+(c?T(' y cejas',' and eyebrows'):''),p=s[2]+(c?20:0),m=s[3]+(c?10:0),dn=D[L][dSel.d].toLowerCase()+' '+dSel.n,hs=H[dSel.d].map(function(r){return hm(r[0])+'–'+hm(r[1])}).join(T(' y ',' and '));
+$('t-n').textContent=nm;$('t-c').textContent=elegido!==null?T('Estilo: ','Style: ')+T(CUTS[elegido][1],CUTS[elegido][2])+' · '+T('abierto ','open ')+hs:T('Abierto ese día: ','Open that day: ')+hs;$('t-m').textContent=m+' min';cuenta($('t-p'),p);$('t-cal').textContent=T('Ver horas libres del ','See free times on ')+dn;$('t-cal').href=CAL+'?month='+dSel.iso.slice(0,7)+'&date='+dSel.iso+'&utm_source=web';
+$('t-wa').href=wa(T('Hola Garder, quiero cita para ','Hi Garder, I would like to book: ')+nm.toLowerCase()+(elegido!==null?T(', estilo ',', style ')+T(CUTS[elegido][1],CUTS[elegido][2]).toLowerCase():'')+T(', el ',', on ')+dn+' ('+p+' €)')}
+function cuenta(el,v){var a=+(el.dataset.v||v);el.dataset.v=v;if(RM||a===v){el.textContent=v+' €';return}var t0=performance.now();(function f(t){if(+el.dataset.v!==v)return;var q=Math.min(1,Math.max(0,(t-t0)/350));el.textContent=Math.round(a+(v-a)*q)+' €';if(q<1)requestAnimationFrame(f)})(t0);setTimeout(function(){if(+el.dataset.v===v)el.textContent=v+' €'},420)}
+$('tabla').addEventListener('change',ticket);$('k-b').onclick=function(){$('s-nino').checked=true;$('s-cejas').checked=false;ticket();ir('reserva')};
+
+/* local */
+var iP=0;PTS.forEach(function(p,i){var b=document.createElement('button');b.type='button';b.className='pt';b.style.left=p[0]+'%';b.style.top=p[1]+'%';b.setAttribute('aria-label',p[2]);b.onclick=function(){punto(i)};$('pts').appendChild(b);var q=document.createElement('button');q.type='button';q.onclick=function(){punto(i,1)};$('puntos').appendChild(q)});
+function punto(i,mv){iP=i;var p=PTS[i];$('f-n').textContent=T(p[2],p[3]);$('f-p').textContent=T(p[4],p[5]);[].forEach.call($('pts').children,function(b,k){b.setAttribute('aria-pressed',k===i)});[].forEach.call($('puntos').children,function(b,k){b.textContent=T(PTS[k][2],PTS[k][3]);b.setAttribute('aria-pressed',k===i)});if(mv){var v=$('visor'),w=v.firstElementChild.offsetWidth;v.scrollTo({left:w*p[0]/100-v.clientWidth/2,behavior:RM?'auto':'smooth'})}}
+
+/* recogida */
+var LA=41.3767034,LO=2.1632532,RD=Math.PI/180;
+function km(a,b){return[(b-LO)*RD*Math.cos(LA*RD)*6371,(a-LA)*RD*6371]}
+function zonas(){var v=$('zona').value;$('zona').innerHTML=ZON.map(function(z,i){return '<option value="'+i+'">'+T(z[0],z[1])+'</option>'}).join('')+'<option value="a">'+T('Aeropuerto de Barcelona','Barcelona Airport')+'</option>';$('zona').value=v||'0'}
+function ride(la,lo,nm){var lim=false,o=$('r-o'),x=40,y=402,ok=true;if(la===null)o.textContent=T('Desde el aeropuerto: te recogemos gratis','From the airport: we pick you up for free');else{var v=km(la,lo),k=Math.sqrt(v[0]*v[0]+v[1]*v[1]),e=k>3.5?3.5/k:1;ok=k<=2.8;lim=!ok&&k<=3.3;x=240+v[0]*e*55;y=205-v[1]*e*55;var ks=k.toFixed(1);o.textContent=ok?T('A unos '+ks.replace('.',',')+' km: te recogemos gratis','About '+ks+' km: we pick you up for free'):lim?T('A unos '+ks.replace('.',',')+' km: justo en el límite, pregúntanos','About '+ks+' km: right on the edge, ask us'):T('A unos '+ks.replace('.',',')+' km: fuera de la zona, pregúntanos','About '+ks+' km: outside the area, ask us')}
+$('r-d').style.transition=RM?'none':'transform .7s cubic-bezier(.3,1.4,.5,1)';$('r-d').style.transform='translate('+x+'px,'+y+'px)';$('r-l').setAttribute('d','M240 205L'+x+' '+y);$('r-l').setAttribute('stroke',ok||lim?'#FFD447':'#FF8A80');o.style.color=ok||lim?'':'#FF9C94';
+$('r-wa').href=wa(T('Hola Garder, tengo cita y quiero pedir recogida (Garder Ride) desde ','Hi Garder, I have a booking and would like a pick-up (Garder Ride) from ')+nm)}
+function zsel(){var v=$('zona').value;if(v==='a')ride(null,null,T('el aeropuerto','the airport'));else{var z=ZON[+v];ride(z[2],z[3],T(z[0],z[1]))}}
+$('zona').onchange=zsel;$('geo').onclick=function(){if(!navigator.geolocation){$('r-o').textContent=T('Tu navegador no deja usar la ubicación. Elige tu barrio.','Your browser does not allow location. Choose your area.');return}$('r-o').textContent=T('Buscando…','Looking…');navigator.geolocation.getCurrentPosition(function(p){ride(p.coords.latitude,p.coords.longitude,T('mi ubicación','my location'))},function(){$('r-o').textContent=T('No pude ver tu ubicación. Elige tu barrio.','Could not get your location. Choose your area.')},{timeout:9000})};
+
+/* estrellas, regalo, compartir, contacto */
+$('estre').innerHTML=Array(5).fill('<svg viewBox="0 0 24 24"><path d="M12 1.6l3.2 6.7 7.3 1-5.3 5.1 1.3 7.3L12 18.2l-6.5 3.5 1.3-7.3L1.5 9.3l7.3-1Z"/></svg>').join('');
+function gsel(){var v=$('g-srv').value;$('g-srv').innerHTML=SRV.map(function(s,i){return '<option value="'+i+'">'+T(s[0],s[1])+' · '+s[2]+' €</option>'}).join('');$('g-srv').value=v||'0'}
+function bono(){var s=SRV[+$('g-srv').value||0];$('bo-n').textContent=T(s[0],s[1]);$('bo-p').textContent=T('Para ','For ')+($('g-para').value||'…');$('bo-d').textContent=T('De ','From ')+($('g-de').value||'…')}
+['g-para','g-de','g-srv'].forEach(function(i){$(i).addEventListener('input',bono)});
+$('reg-f').onsubmit=function(e){e.preventDefault();var s=SRV[+$('g-srv').value];window.open(wa(T('Hola Garder, quiero regalar un bono de '+s[0].toLowerCase()+' ('+s[2]+' €) para '+$('g-para').value+', de parte de '+$('g-de').value,'Hi Garder, I would like a gift card: '+s[1].toLowerCase()+' ('+s[2]+' €) for '+$('g-para').value+', from '+$('g-de').value)),'_blank')};
+(function(){var b=$('bono'),c=b.firstElementChild;b.addEventListener('pointermove',function(e){if(RM)return;var r=b.getBoundingClientRect();c.style.transform='rotateY('+((e.clientX-r.left)/r.width-.5)*16+'deg) rotateX('+(.5-(e.clientY-r.top)/r.height)*14+'deg)'});b.addEventListener('pointerleave',function(){c.style.transform=''})})();
+$('comp').onclick=function(){var d={title:'Premium Barber Shop Afro',text:T('Mira esta barbería de Sant Antoni','Check out this barbershop in Sant Antoni'),url:'https://barberafrobarcelona.com/'};if(navigator.share)navigator.share(d).catch(function(){});else if(navigator.clipboard)navigator.clipboard.writeText(d.url).then(function(){$('comp-o').textContent=T('Enlace copiado','Link copied')},function(){$('comp-o').textContent=d.url});else $('comp-o').textContent=d.url};
+$('vcf').href='data:text/vcard;charset=utf-8,'+encodeURIComponent('BEGIN:VCARD\r\nVERSION:3.0\r\nFN:Premium Barber Shop Afro\r\nORG:Premium Barber Shop Afro\r\nTEL;TYPE=CELL:+34722753069\r\nADR;TYPE=WORK:;;Carrer del Parlament 36-38;Barcelona;;08015;ES\r\nURL:https://barberafrobarcelona.com/\r\nEND:VCARD');
+
+/* idioma */
+function idioma(l){L=l;document.documentElement.lang=l;els.forEach(function(e){var d=l==='en'?EN:l==='ca'?CA:ES;e.textContent=d[e.dataset.i]||ES[e.dataset.i];if(e.classList.contains('tx'))parte(e)});manif();$('z-wa').href=wa(T('Hola Garder, quiero pedir cita','Hi Garder, I would like to book'));$('b-ca').setAttribute('aria-pressed',l==='ca');$('b-es').setAttribute('aria-pressed',l==='es');$('b-en').setAttribute('aria-pressed',l==='en');$('f-wa').href=wa(T('Hola Garder, quiero pedir cita','Hi Garder, I would like to book'));horario();dias();corte(iC,true);punto(iP);zonas();zsel();gsel();bono()}
+$('b-ca').onclick=function(){idioma('ca')};$('b-es').onclick=function(){idioma('es')};$('b-en').onclick=function(){idioma('en')};
+var DES={es:['Rastas arriba, lados limpios y el contorno marcado.','Rastas cortas que caen solas y la nuca limpia.','Volumen arriba, fade a los lados y barba perfilada.','Corto y con forma, con el contorno marcado.','Volumen con textura y un fade alto.','Líneas dibujadas sobre el fade. Tú traes la idea.','De pelo a piel sin un solo escalón.','Largo hacia atrás y un fade que lo sostiene.','Corto, parejo y con el contorno bien marcado.','Al mínimo, con un fade que termina en la piel.'],
+ca:['Rastes a dalt, costats nets i el contorn marcat.','Rastes curtes que cauen soles i el clatell net.','Volum a dalt, fade als costats i barba perfilada.','Curt i amb forma, amb el contorn marcat.','Volum amb textura i un fade alt.','Línies dibuixades sobre el fade. Tu portes la idea.','De cabell a pell sense cap esglaó.','Llarg cap enrere i un fade que el sosté.','Curt, parell i amb el contorn ben marcat.','Al mínim, amb un fade que acaba a la pell.'],
+en:['Locs up top, clean sides and a sharp line-up.','Short locs that fall on their own and a clean nape.','Volume on top, faded sides and a shaped beard.','Short, shaped and sharply lined up.','Textured volume with a high fade.','Lines drawn into the fade. You bring the idea.','From hair to skin without a single step.','Long and swept back, with a fade to hold it.','Short, even and sharply lined up.','As low as it goes, fading into the skin.']};
+Object.assign(EN,{sub:'More than 28 years of craft. One appointment, one chair and 45 minutes that are all yours.',son:'Sound on',n1:'Cuts',n2:'Prices',n3:'The shop',n4:'Garder',n5:'Pick-up',n6:'Where',n7:'Your visit',n8:'Gift',man:'Nobody cuts in a hurry here. First we look at your hair and your face. Then we choose the cut. And only then: clippers, razor and forty-five minutes for you.',l_h:'From curl to skin',l_p:'Ten cuts by Garder, from longest to shortest. Scroll and watch the hair fall.',l_b:'I want this cut',c_h:'How your visit goes',c1:'Drinks are on us',c1p:'Coffee, juice, soft drinks, water or beer. And sweets for the little one.',c2:'You pick the music',c2p:'An iPad at every chair. Your playlist, your series or the karaoke on the wall.',c3:'We look at your hair',c3p:'Your hair and your features decide. We talk it through before the clippers go on.',c4:'We cut',c4p:'Fade, line-up, beard and eyebrows. In winter, steam to relax your skin.',c5:'You wear it home',c5p:'And on your phone: if you like, we film it and send it to you.',p_h:'Pick a service and a day',v_h:'Come in, make yourself at home',v_p:'Tap the dots to see what is waiting for you.',ga_h:'The shop, up close',ga_p:'Tap a photo to see it full size.',y_h:'Garder Mera Mañón',y_p:'Barber. Specialist in afro and curly hair, and in any hair that sits in his chair.',y1:'years of craft',y3:'just for you',r_h:'We come and get you',r_p:'It is called Garder Ride. If you are within 3 km, or arriving from the airport, we pick you up for free. You only pay for your cut.',q_h:'1,028 reviews say so',z_h:'Your turn?',z_p:'Pick your time. The rest is on us.',ft1:'The barbershop',ft2:'Follow us'});
+var CA={demo:'Mostra feta per Faro per al Garder. No és el web oficial.',rapa:'Passa la màquina amb el dit',son:'Amb so',h1:'Cabell afro i arrissat, tallat sense pressa',sub:'Més de 28 anys d’ofici. Una cita, una cadira i 45 minuts que són només teus.',cita:'«Amb cada client prefereixo la qualitat a la quantitat.»',prueba:'5,0 ★ · 1.028 ressenyes a Google',reservar:'Reservar cita',vercortes:'Triar el meu tall',reservar2:'Reservar',d1:'nota a Google',d2:'ressenyes a Google',d3n:'+28 anys',d3:'d’experiència',d4n:'Amb cita',d4:'un client, el seu temps',n1:'Talls',n2:'Preus',n3:'El local',n4:'Garder',n5:'Et recollim',n6:'On som',n7:'La teva cita',n8:'Regala',man:'Aquí no es talla de pressa. Primer es mira el teu cabell i es mira la teva cara. Després es decideix el tall. I llavors sí: màquina, navalla i quaranta-cinc minuts per a tu.',l_h:'De l’arrissat a la pell',l_p:'Deu talls del Garder, del més llarg al més curt. Baixa i mira com cau el cabell.',l_l:'Llarg',l_c:'Curt',l_b:'Vull aquest tall',c_h:'Així és la teva cita',c1:'Convida la casa',c1p:'Cafè, suc, refresc, aigua o cervesa. I llaminadures per al petit.',c2:'Poses la teva música',c2p:'Un iPad a cada cadira. La teva llista, la teva sèrie o el karaoke de la paret.',c3:'Mirem el teu cabell',c3p:'El teu cabell i les teves faccions decideixen. En parlem abans d’engegar la màquina.',c4:'Tallem',c4p:'Fade, contorn, barba i celles. A l’hivern, vapor per relaxar la pell.',c5:'Te l’emportes posat',c5p:'I al mòbil: si vols, gravem el procés i te l’enviem.',p_h:'Tria servei i dia, i llestos',s1:'Tall adult premium',s1p:'Afro, arrissat i tota mena de textures. Fade amb una graduació suau, sense esglaons.',s2:'Tall i barba premium',s2p:'El teu tall i afaitat amb navalla o, si tens la pell sensible, amb màquina en sec.',s3:'Tall infantil',s3p:'Amb butaca pròpia, consola i molta paciència.',s4:'Afaitat premium',s4p:'A navalla, per a un acabat net, o amb màquina si ho prefereixes.',s5:'Celles amb navalla',s5p:'Perfilades i sense dolor. Afegeix-les al teu tall.',t_d:'Quin dia et va bé?',t_wa:'Demanar-la per WhatsApp',v_h:'Entra, ets a casa teva',v_p:'Toca els punts i mira què t’espera.',ga_h:'La barberia, de prop',ga_p:'Toca una foto per veure-la gran.',y_p:'Barber. Especialista en afro i arrissat, i en qualsevol cabell que segui a la seva cadira.',y1:'anys d’ofici',y3:'per a tu',k_h:'Aquí els petits condueixen',k_p:'Tu et talles el cabell i el teu petit agafa el volant. Quan li toca, té la seva pròpia butaca.',k1:'Butaca de Doraemon',k2:'PlayStation 5 Pro amb volant',k3:'iPad i tele davant de la cadira',k_b:'Reservar tall infantil · 35 €',j_t:'Condueix tu també',j_p:'Esquiva els cons i recull les pintes.',j_b:'Jugar',r_h:'Et venim a buscar',r_p:'Es diu Garder Ride. Si ets a menys de 3 km o arribes des de l’aeroport, et recollim gratis. Només pagues el teu tall.',r_z:'On ets?',r_g:'Fer servir la meva ubicació',r_m:'Matí',r_m1:'10:30 recollida',r_m2:'13:30 tornada',r_t:'Tarda',r_t1:'16:30 recollida',r_t2:'21:00 tornada',r_pk:'Véns en cotxe? Plaça de pàrquing inclosa amb el tall, amb reserva prèvia.',r_b:'Demanar recollida',r_s:'Places limitades. Primer reserva la cita i després escriu-nos per organitzar-ho. La distància és aproximada, en línia recta, i la teva ubicació no surt del teu mòbil.',q_h:'Ho diuen 1.028 ressenyes',q2:'Ressenya de Google, en castellà. N’hi ha 1.028 (vist l’1 de desembre de 2026).',t1:'Música',t2:'Beguda',t3:'Servei',t4:'Ressenyes que parlen de cada cosa, segons Google.',q_b:'Llegir les ressenyes',vd_h:'La barberia en 31 segons',vd_p:'La recollida, la música, els petits i els talls del Garder. Dona-li al play.',vd_b:'Compartir amb un amic',g_i:'Idea de Faro per a aquest Nadal',g_h:'Regala un tall',g_1:'Per a',g_2:'De part de',g_3:'Què li regales',g_b:'Demanar el val per WhatsApp',g_s:'Es paga a la barberia o com digui el Garder.',h_h:'Horari',dn_h:'On som',dn_b:'Com arribar-hi',dn_c:'Desar contacte',f1:'Només talleu cabell afro?',f1p:'No. Som especialistes en afro i arrissat, i treballem tota mena de textures.',f2:'Cal reservar?',f2p:'Sí, atenem amb cita. Tria servei i dia a dalt, o escriu-nos per WhatsApp.',f3:'Puc venir amb el meu fill?',f3p:'És clar. Té butaca pròpia, PlayStation 5 amb volant i iPad. El seu tall dura 30 minuts i costa 35 €.',f4:'Em recolliu?',f4p:'Sí, gratis, si ets a menys de 3 km o arribes des de l’aeroport. Les places són limitades: reserva la cita i després escriu-nos.',z_h:'Et toca?',z_p:'Tria la teva hora. La resta va a compte nostre.',ft1:'La barberia',ft2:'Segueix-nos',legal:'Avís legal, privacitat i galetes: amb les dades del negoci, abans de publicar.'};
+PAR=[['Rastas recogidas','Rastes recollides'],['Rastas sueltas','Rastes soltes'],['Afro medio','Afro mitjà'],['Afro corto','Afro curt'],['Texturizado','Texturitzat'],['Diseño','Disseny'],['Degradado','Degradat'],['Peinado atrás','Pentinat enrere'],['Rapado','Rapat'],['Rasurado','Rasurat'],['Corte adulto','Tall adult'],['Corte y barba','Tall i barba'],['Corte infantil','Tall infantil'],['Afeitado','Afaitat'],['corte adulto','tall adult'],['corte y barba','tall i barba'],['corte infantil','tall infantil'],['afeitado','afaitat'],[' y cejas',' i celles'],['Estilo: ','Estil: '],[', estilo ',', estil '],['Abierto hasta las ','Obert fins a les '],['Abierto ese día: ','Obert aquell dia: '],['Abierto','Obert'],['abierto ','obert '],['Cerrado · abre hoy a las','Tancat · obre avui a les'],['Cerrado · abre mañana a las','Tancat · obre demà a les'],['Cerrado · abre el ','Tancat · obre '],['Cerrado','Tancat'],[' a las ',' a les '],['lunes','dilluns'],['martes','dimarts'],['miércoles','dimecres'],['jueves','dijous'],['viernes','divendres'],['sábado','dissabte'],['domingo','diumenge'],['Ver horas libres del ','Veure hores lliures: '],['Hola Garder, quiero cita para ','Hola Garder, vull cita per a '],['Hola Garder, quiero pedir cita','Hola Garder, vull demanar cita'],['Hola Garder, tengo cita y quiero pedir recogida (Garder Ride) desde ','Hola Garder, tinc cita i vull demanar recollida (Garder Ride) des de '],['Hola Garder, quiero regalar un bono de ','Hola Garder, vull regalar un val de '],[', de parte de ',', de part de '],[' para ',' per a '],['Para ','Per a '],['De ','De '],['A unos ','A uns '],['te recogemos gratis','et recollim gratis'],['justo en el límite, pregúntanos','just al límit, pregunta’ns'],['fuera de la zona, pregúntanos','fora de la zona, pregunta’ns'],['Desde el aeropuerto','Des de l’aeroport'],['Aeropuerto de','Aeroport de'],['el aeropuerto','l’aeroport'],['mi ubicación','la meva ubicació'],['Buscando…','Buscant…'],['Tu navegador no deja usar la ubicación. Elige tu barrio.','El teu navegador no deixa fer servir la ubicació. Tria el teu barri.'],['No pude ver tu ubicación. Elige tu barrio.','No he pogut veure la teva ubicació. Tria el teu barri.'],['Tu silla','La teva cadira'],['45 minutos para ti, sin prisa y con las estaciones limpias entre cliente y cliente.','45 minuts per a tu, sense pressa i amb les estacions netes entre client i client.'],['45 minutos per a ti, sin prisa y con las estaciones limpias entre cliente y cliente.','45 minuts per a tu, sense pressa i amb les estacions netes entre client i client.'],['Pantallas, micro y altavoces. Si te animas.','Pantalles, micro i altaveus. Si t’hi atreveixes.'],['Tu música','La teva música'],['Un iPad en cada silla: YouTube, Netflix o lo que quieras.','Un iPad a cada cadira: YouTube, Netflix o el que vulguis.'],['Algo de beber','Alguna cosa per beure'],['Café, zumo, refresco, agua o cerveza, y chuches. Gratis.','Cafè, suc, refresc, aigua o cervesa, i llaminadures. Gratis.'],['Vapor en invierno','Vapor a l’hivern'],['Relaja, hidrata y limpia la piel, y evita irritaciones.','Relaxa, hidrata i neteja la pell, i evita irritacions.'],['Sillón de Doraemon','Butaca de Doraemon'],['El de los peques, personalizado.','La dels petits, personalitzada.'],['Volante de PS5','Volant de PS5'],['PlayStation 5 Pro con simulador de volante.','PlayStation 5 Pro amb simulador de volant.'],['Has recogido ','Has recollit '],[' peines',' pintes'],[' peine',' pinta'],['Enlace copiado','Enllaç copiat'],['Mira esta barbería de Sant Antoni','Mira aquesta barberia de Sant Antoni']];
+/* textos partidos en palabras y manifiesto */
+function parte(e){var t=e.textContent;e.setAttribute('aria-label',t);e.textContent='';t.split(' ').forEach(function(w,k){if(k)e.appendChild(document.createTextNode(' '));var s=document.createElement('span');s.className='w';s.setAttribute('aria-hidden','true');s.style.setProperty('--k',k);var i=document.createElement('i');i.textContent=w;s.appendChild(i);e.appendChild(s)})}
+function manif(){var e=$('man-t'),t=e.textContent;e.textContent='';t.split(' ').forEach(function(w){var s=document.createElement('span');s.textContent=w+' ';e.appendChild(s)})}
+function aCorte(i){var s=$('cortes'),r=s.getBoundingClientRect(),h=s.offsetHeight-innerHeight;if(RM||h<50){corte(i);return}scrollTo({top:scrollY+r.top+h*(i+.5)/CUTS.length,behavior:Math.abs(i-iC)>1?'instant':'smooth'});corte(i)}
+[].forEach.call(document.querySelectorAll('[data-src]'),function(m){m.src=IMG[m.dataset.src]});
+
+idioma('es');
+
+/* rizos */
+function rnd(s){return function(){s|=0;s=s+0x6D2B79F5|0;var t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function rizos(c,semilla,fin,paso){var w=c.clientWidth,h=c.clientHeight;if(!w)return;var k=Math.min(2,window.devicePixelRatio||1);c.width=w*k;c.height=h*k;var x=c.getContext('2d'),r=rnd(semilla);x.scale(k,k);x.lineCap='round';var lim=h*fin;for(var y=-paso;y<lim;y+=paso*.62){var f=1-y/lim;for(var px=-paso;px<w+paso;px+=paso*.8){var g=Math.max(0,Math.min(1,f-Math.sin(px/w*Math.PI)*.1));if(r()>Math.pow(g,.4)+.04)continue;var cx=px+(r()-.5)*paso*1.5,cy=y+(r()-.5)*paso*1.4,R=paso*(.2+.98*Math.pow(g,.9)),v=.25+1.75*Math.pow(g,1.1),a0=r()*6.28,s=r()<.5?-1:1;x.strokeStyle=r()<.14&&g>.35?'rgba(110,70,46,'+(.6+g*.4)+')':'rgba(20,11,7,'+(.6+g*.4)+')';x.lineWidth=1+g*2.6;x.beginPath();for(var t=0;t<=1.001;t+=.06){var an=a0+s*t*v*6.28,ra=R*(1-.72*t),X=cx+Math.cos(an)*ra,Y=cy+Math.sin(an)*ra;t?x.lineTo(X,Y):x.moveTo(X,Y)}x.stroke()}}}
+
+/* portada: rapar con el dedo */
+var cv=$('rizo'),hero=$('inicio'),mq=$('maq'),MV=function(){return innerWidth<861},ult=null,cae=[],tocado=false;
+function crece(){rizos(cv,7,MV()?.56:.62,MV()?10:13)}
+function corta(x,y){var k=cv.width/cv.clientWidth,c=cv.getContext('2d'),w=MV()?62:102;c.save();c.setTransform(k,0,0,k,0,0);c.globalCompositeOperation='destination-out';c.lineWidth=w;c.beginPath();if(ult){c.moveTo(ult[0],ult[1]);c.lineTo(x,y+.1);c.stroke()}c.beginPath();c.arc(x,y,w/2,0,7);c.fill();c.restore();ult=[x,y];zumba();if(!RM&&y<hero.clientHeight*.58)for(var i=0;i<2;i++)cae.push({x:x+(Math.random()-.5)*w,y:y,vx:(Math.random()-.5)*90,vy:-30-Math.random()*80,a:Math.random()*6,r:3+Math.random()*6,t:0})}
+function pone(x,y){var w=mq.clientWidth;mq.style.transform='translate('+(x-w/2)+'px,'+(y-w*2.42)+'px)'}
+var fx=document.createElement('canvas');fx.style.cssText='position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3';hero.appendChild(fx);var fc=fx.getContext('2d'),an=false;
+function anima(){if(an||!cae.length)return;an=true;fx.width=hero.clientWidth;fx.height=hero.clientHeight;var t0=performance.now();(function f(t){var dt=Math.max(0,Math.min(.04,(t-t0)/1000));t0=t;fc.clearRect(0,0,fx.width,fx.height);cae=cae.filter(function(p){return p.t<1.1});cae.forEach(function(p){p.t+=dt;p.vy+=900*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;fc.strokeStyle='rgba(20,11,7,'+Math.max(0,1-p.t)+')';fc.lineWidth=2;fc.beginPath();fc.arc(p.x,p.y,p.r,p.a,p.a+4.2);fc.stroke()});if(cae.length)requestAnimationFrame(f);else{fc.clearRect(0,0,fx.width,fx.height);an=false}})(t0)}
+hero.addEventListener('pointermove',function(e){if(e.target.closest('a,button'))return;var r=hero.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;tocado=true;pone(x,y);corta(x,y);anima()});
+hero.addEventListener('pointerdown',function(){ult=null;tocado=true});hero.addEventListener('pointerleave',function(){ult=null});
+$('rapa').onclick=function(){tocado=true;demo(true)};
+function demo(todo){var w=hero.clientWidth,h=hero.clientHeight*(MV()?.5:.6),mv=MV(),n=mv?(todo?8:5):(todo?13:7),ini=mv?(todo?.04:.34):(todo?.04:.5),paso=(todo?.95:(mv?.64:.48))/n,k=0;if(todo)crece();(function pasada(){if(k>=n){ult=null;return}var x=w*(ini+paso*(k+.5)),t0=performance.now(),dur=todo?240:340;ult=null;(function f(t){if(!todo&&tocado){ult=null;return}var q=Math.max(0,Math.min(1,(t-t0)/dur)),y=h*q;pone(x,y);corta(x,y);anima();if(q<1)requestAnimationFrame(f);else{k++;pasada()}})(t0)})()}
+function fijo(){var w=hero.clientWidth,h=hero.clientHeight*.5;for(var i=0;i<6;i++){ult=null;var x=w*(.4+.11*i);corta(x,0);corta(x,h)}ult=null;cae=[]}
+crece();pone(hero.clientWidth*.62,hero.clientHeight*.2);
+if(RM)fijo();else setTimeout(function(){if(!tocado)demo(false)},700);
+function pbono(){rizos($('bono-c'),21,.55,9)}pbono();
+var W=innerWidth,tm;addEventListener('resize',function(){if(innerWidth===W)return;W=innerWidth;clearTimeout(tm);tm=setTimeout(function(){crece();fijo();pbono()},150)});
+
+/* barra de progreso y entradas */
+function barra(){var d=document.documentElement;$('poste').style.transform='scaleX('+Math.min(1,d.scrollTop/Math.max(1,d.scrollHeight-innerHeight))+')'}addEventListener('scroll',barra,{passive:true});barra();
+if('IntersectionObserver' in window&&!RM){var io=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;var el=x.target;io.unobserve(el);el.classList.remove('pre');if(el.dataset.b)el.animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration:900,easing:'cubic-bezier(.2,.8,.2,1)'});if(el.dataset.s)[].forEach.call(el.children,function(s,i){s.animate([{transform:'scale(0) rotate(-120deg)'},{transform:'scale(1.25) rotate(8deg)',offset:.7},{transform:'none'}],{duration:520,delay:i*120,fill:'backwards',easing:'ease-out'})});if(el.dataset.n){var n=+el.dataset.n,t0=performance.now();(function f(t){var q=Math.max(0,Math.min(1,(t-t0)/1400));q=1-Math.pow(1-q,3);el.textContent=(el.dataset.p||'')+Math.round(n*q).toLocaleString(L==='en'?'en-GB':'de-DE')+(el.dataset.q||'');if(q<1)requestAnimationFrame(f)})(t0)}})},{rootMargin:'0px 0px -12% 0px'});
+[].forEach.call(document.querySelectorAll('.rv,.tx,.ph.cl'),function(e){if(e.getBoundingClientRect().top>innerHeight)e.classList.add('pre');io.observe(e)});[].forEach.call(document.querySelectorAll('.barras i'),function(e){e.dataset.b=1;io.observe(e)});$('estre').dataset.s=1;io.observe($('estre'));[].forEach.call(document.querySelectorAll('[data-n]'),function(e){io.observe(e)})}
+
+/* galería con visor */
+var GAL=[['local2','x4'],['poste',''],['diseno',''],['sillon','x4'],['rastas-recogidas',''],['estudio','y3'],['doraemon',''],['afro-corto',''],['mostrador','x4'],['sofa',''],['degradado',''],['volante',''],['planta','y3'],['silla',''],['rapado',''],['vapor',''],['local3','x4'],['rastas',''],['texturizado',''],['barra','x4'],['afro-medio',''],['rasurado',''],['clasico',''],['sillas','x3']],gi=0;
+GAL.forEach(function(g,i){var b=document.createElement('button');b.type='button';b.className=g[1]+' ph0';b.setAttribute('aria-label','Foto '+(i+1));b.innerHTML='<img src="'+IMG[g[0]]+'" alt="" loading="lazy">';b.onclick=function(){foto(i);$('luz').showModal()};$('bento').appendChild(b)});
+function foto(i,dir){gi=(i+GAL.length)%GAL.length;var m=$('luz-i');m.src=IMG[GAL[gi][0]];$('luz-n').textContent=(gi+1)+' / '+GAL.length;if(dir&&!RM)m.animate([{transform:'translateX('+dir*70+'px)',opacity:0},{transform:'none',opacity:1}],{duration:320,easing:'cubic-bezier(.16,1,.3,1)'})}
+$('luz-a').onclick=function(){foto(gi-1,-1)};$('luz-b').onclick=function(){foto(gi+1,1)};$('luz-x').onclick=function(){$('luz').close()};
+$('luz').addEventListener('click',function(e){if(e.target===this)this.close()});$('luz').addEventListener('keydown',function(e){if(e.key==='ArrowLeft')foto(gi-1,-1);if(e.key==='ArrowRight')foto(gi+1,1)});
+(function(){var x0=null;$('luz-i').addEventListener('pointerdown',function(e){x0=e.clientX;e.preventDefault()});$('luz').addEventListener('pointerup',function(e){if(x0===null)return;var d=e.clientX-x0;x0=null;if(Math.abs(d)>40)foto(gi+(d<0?1:-1),d<0?1:-1)})})();
+/* menú */
+$('hamb').onclick=function(){$('menu').showModal()};$('menu-x').onclick=function(){$('menu').close()};[].forEach.call($('menu').querySelectorAll('a'),function(a){a.addEventListener('click',function(){$('menu').close()})});
+/* sonido de la máquina */
+var AC=null,GN=null,sonido=false,apaga;
+$('son').onclick=function(){sonido=!sonido;this.setAttribute('aria-pressed',sonido);this.style.background=sonido?'var(--talco)':'';this.style.color=sonido?'var(--tinta)':'';if(sonido&&!AC){try{AC=new (window.AudioContext||window.webkitAudioContext)();GN=AC.createGain();GN.gain.value=0;var lp=AC.createBiquadFilter();lp.type='lowpass';lp.frequency.value=2600;[118,236,354,590].forEach(function(f,i){var o=AC.createOscillator(),g=AC.createGain();o.type='sawtooth';o.frequency.value=f;g.gain.value=.09/(i+1);o.connect(g);g.connect(lp);o.start()});lp.connect(GN);GN.connect(AC.destination)}catch(e){sonido=false}}if(sonido){if(AC)AC.resume();tocado=true;demo(true)}};
+function zumba(){if(navigator.vibrate&&tocado&&!zumba.t){zumba.t=1;try{navigator.vibrate(8)}catch(e){}setTimeout(function(){zumba.t=0},90)}if(!sonido||!GN)return;GN.gain.setTargetAtTime(.5,AC.currentTime,.02);clearTimeout(apaga);apaga=setTimeout(function(){GN.gain.setTargetAtTime(0,AC.currentTime,.05)},120)}
+/* final con rizos que crecen */
+function prizo2(){rizos($('rizo2'),33,.52,MV()?11:15)}prizo2();
+/* motor de scroll */
+var ULT=0,PHS=[].slice.call(document.querySelectorAll('.ph')),POL=[].slice.call(document.querySelectorAll('[data-s]')).filter(function(e){return e.classList.contains('polo')});
+function pro(e){var r=e.getBoundingClientRect();return Math.max(0,Math.min(1,-r.top/Math.max(1,r.height-innerHeight)))}
+function mueveTodo(){var vh=innerHeight,y=scrollY;
+ hero.style.setProperty('--h',Math.min(1,y/vh).toFixed(3));
+ PHS.forEach(function(p){var r=p.getBoundingClientRect();if(r.bottom<-200||r.top>vh+200)return;var v=(r.top+r.height/2-vh/2)/vh;p.style.setProperty('--y',v.toFixed(3));if(p.dataset.v)p.style.transform='translateY('+(v*60*+p.dataset.v).toFixed(1)+'px) rotate('+(v*3*+p.dataset.v).toFixed(2)+'deg)'});
+ var m=$('man').getBoundingClientRect(),ws=$('man-t').children,q=(vh*.82-m.top-m.height*.12)/(m.height*.72);for(var i=0;i<ws.length;i++)ws[i].classList.toggle('on',i/ws.length<q);
+ var c=$('cortes').getBoundingClientRect();if(c.top<=2&&c.bottom>=vh*.4&&$('cortes').offsetHeight>vh*1.5&&!mueveTodo.no){var k=Math.min(9,Math.floor(pro($('cortes'))*10));if(k!==iC)corte(k)}
+ var t=$('tren'),pp=pro($('cita')),an=t.scrollWidth-innerWidth;if($('cita').offsetHeight>vh*1.5){t.style.transform='translateX('+(-an*pp).toFixed(1)+'px)'}$('rj').style.strokeDashoffset=1-pp;$('rj-t').textContent=Math.round(45*pp)+'′';
+ POL.forEach(function(e){e.style.setProperty('--s',(y*.6).toFixed(0))});
+ var f=$('fin').getBoundingClientRect();$('fin').style.setProperty('--c',Math.max(0,Math.min(1,(vh*1.05-f.top)/(f.height*.9))).toFixed(3));
+ if(Math.abs(y-ULT)>6){$('barra').classList.toggle('fuera',y>ULT&&y>vh*.5);ULT=y}
+ barra()}
+var pend=false;addEventListener('scroll',function(){if(pend)return;pend=true;requestAnimationFrame(function(){pend=false;mueveTodo()})},{passive:true});if(!RM)mueveTodo();addEventListener('resize',function(){setTimeout(function(){prizo2();mueveTodo()},200)});
+if(RM)[].forEach.call($('man-t').children,function(s){s.classList.add('on')});
+/* botones con imán y tarjetas con inclinación (solo ratón) */
+if(matchMedia('(hover:hover)').matches&&!RM){[].forEach.call(document.querySelectorAll('.btn'),function(b){b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.setProperty('--mx',((e.clientX-r.left-r.width/2)*.14).toFixed(1)+'px');b.style.setProperty('--my',((e.clientY-r.top-r.height/2)*.22).toFixed(1)+'px')});b.addEventListener('pointerleave',function(){b.style.setProperty('--mx','0px');b.style.setProperty('--my','0px')})});
+[].forEach.call(document.querySelectorAll('.vag .ph'),function(b){b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.transform='perspective(900px) rotateY('+((e.clientX-r.left)/r.width-.5)*9+'deg) rotateX('+(.5-(e.clientY-r.top)/r.height)*8+'deg)'});b.addEventListener('pointerleave',function(){b.style.transform=''})})}
+/* la cinta corre más si bajas rápido */
+(function(){var c=$('cinta'),a=c.getAnimations?c.getAnimations()[0]:null,v=1,ly=scrollY;if(!a||RM)return;addEventListener('scroll',function(){v=Math.min(6,1+Math.abs(scrollY-ly)/14);ly=scrollY;a.playbackRate=v;clearTimeout(c._t);c._t=setTimeout(function(){a.playbackRate=1},160)},{passive:true})})();
+
+/* juego del volante */
+(function(){var c=$('carre'),k=$('kart'),v=$('via'),x=.5,tx=.5,on=false,o=[],sc=0,vel=230,t0,acc=0,off=0,CAR=[.12,.5,.88];
+var CONO='<svg class="obs" viewBox="0 0 60 60"><path d="M30 4L48 46H12Z" fill="#FF7A1A"/><path d="M23 20H37L41 30H19Z" fill="#fff"/><rect x="4" y="46" width="52" height="9" rx="3" fill="#FF7A1A"/></svg>',PEINE='<svg class="obs" viewBox="0 0 60 60"><rect x="8" y="10" width="44" height="14" rx="5" fill="#FFD447"/><path d="M11 24V50M18 24V50M25 24V50M32 24V50M39 24V50M46 24V50" stroke="#FFD447" stroke-width="4" stroke-linecap="round"/></svg>';
+function pon(){k.style.transform='translateX('+((x-.5)*c.clientWidth*.56)+'px) rotate('+((tx-x)*70)+'deg)'}
+function fin(){on=false;$('go').style.display='';$('go').querySelector('b').textContent=T('Has recogido ','You got ')+sc+T(sc===1?' peine':' peines',sc===1?' comb':' combs');o.forEach(function(q){q.e.remove()});o=[]}
+function bucle(t){if(!on)return;var dt=Math.max(0,Math.min(.04,(t-t0)/1000));t0=t;x+=(tx-x)*Math.min(1,dt*9);pon();off+=vel*dt;v.style.webkitMaskPosition=v.style.maskPosition='0 '+(off%88)+'px';vel+=dt*7;acc-=dt;if(acc<=0){acc=.62+Math.random()*.3;var d=document.createElement('div'),pe=Math.random()<.45;d.innerHTML=pe?PEINE:CONO;var e=d.firstChild;c.insertBefore(e,$('go'));o.push({e:e,l:CAR[Math.floor(Math.random()*3)],y:-70,pe:pe})}
+var kx=c.clientWidth*(.5+(x-.5)*.56),ky=c.clientHeight-72;for(var i=o.length-1;i>=0;i--){var q=o[i];q.y+=vel*dt;var qx=c.clientWidth*(.5+(q.l-.5)*.56);q.e.style.transform='translate('+(qx-29)+'px,'+(q.y+70)+'px)';if(Math.abs(qx-kx)<44&&Math.abs(q.y+29-ky)<54){if(q.pe){sc++;$('sc').textContent=sc;q.e.remove();o.splice(i,1)}else{fin();return}}else if(q.y>c.clientHeight+80){q.e.remove();o.splice(i,1)}}requestAnimationFrame(bucle)}
+$('go-b').onclick=function(){sc=0;vel=230;acc=.4;x=tx=.5;$('sc').textContent='0';$('go').style.display='none';on=true;t0=performance.now();requestAnimationFrame(bucle)};
+function mueve(s){var i=0;CAR.forEach(function(b,n){if(Math.abs(b-tx)<Math.abs(CAR[i]-tx))i=n});tx=CAR[Math.max(0,Math.min(2,i+s))]}
+$('iz').onpointerdown=function(){mueve(-1)};$('de').onpointerdown=function(){mueve(1)};addEventListener('keydown',function(e){if(!on)return;if(e.key==='ArrowLeft'){mueve(-1);e.preventDefault()}if(e.key==='ArrowRight'){mueve(1);e.preventDefault()}});pon()})();
+})();
+
+</script>
+</body></html>
